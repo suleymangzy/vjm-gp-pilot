@@ -50,7 +50,7 @@ class StandardGP:
         values = np.array([(ind.o1, ind.o2) for ind in pool])
         self.archive = [pool[i] for i in nondominated_fronts(values)[0]]
 
-    def fit(self, X, y):
+    def fit(self, X, y, *, cv_X=None, cv_y=None):
         X = np.asarray(X, dtype=float)
         y = np.asarray(y, dtype=float)
         c = self.config
@@ -60,9 +60,11 @@ class StandardGP:
             raise ValueError("Invalid population, generation, or K")
         if not np.isclose(c.crossover_rate + c.mutation_rate, 1.0):
             raise ValueError("Crossover and mutation rates must sum to one")
+        if (cv_X is None) != (cv_y is None):
+            raise ValueError("cv_X and cv_y must be provided together")
         start = perf_counter()
         rng = np.random.default_rng(self.seed)
-        self.vicinal = self._make_vicinal(X, y, rng)
+        self.vicinal = self._make_vicinal(X, y, rng, cv_X, cv_y)
         Xvic = self.vicinal.X if self.vicinal is not None else None
         self.cache = TreeEvalCache(X, Xvic, self.use_cache)
         self.t_ridge = 0.0
@@ -99,7 +101,7 @@ class StandardGP:
         self.t_total = perf_counter() - start
         return self
 
-    def _make_vicinal(self, X, y, rng):
+    def _make_vicinal(self, X, y, rng, cv_X, cv_y):
         return None
 
     def predict(self, X):
@@ -113,5 +115,6 @@ class VJMGP(StandardGP):
         super().__init__(config, seed)
         self.use_cache = use_cache
 
-    def _make_vicinal(self, X, y, rng):
-        return synthesize(X, y, rng, self.seed, self.config.K, self.config.gamma)
+    def _make_vicinal(self, X, y, rng, cv_X, cv_y):
+        return synthesize(X, y, rng, self.seed, self.config.K, self.config.gamma,
+                          cv_X=cv_X, cv_y=cv_y)

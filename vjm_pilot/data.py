@@ -15,6 +15,8 @@ class Dataset:
     y_scaler: StandardScaler
     y_min: float
     y_max: float
+    X_train_raw: np.ndarray
+    y_train_raw: np.ndarray
 
     def test_predictions(self, standardized_predictions):
         predictions = self.y_scaler.inverse_transform(
@@ -35,4 +37,4 @@ def load_dataset(name, seed):
     ys = StandardScaler().fit(y_train.reshape(-1, 1))
     return Dataset(xs.transform(X_train), xs.transform(X_test),
                    ys.transform(y_train.reshape(-1, 1)).ravel(), y_test, ys,
-                   float(y_train.min()), float(y_train.max()))
+                   float(y_train.min()), float(y_train.max()), X_train, y_train)

@@ -1,8 +1,11 @@
 from dataclasses import dataclass
 
 import numpy as np
+from sklearn.compose import TransformedTargetRegressor
 from sklearn.ensemble import ExtraTreesRegressor
 from sklearn.model_selection import KFold, cross_val_score
+from sklearn.pipeline import make_pipeline
+from sklearn.preprocessing import StandardScaler
 
 
 @dataclass(frozen=True)
@@ -16,13 +19,24 @@ class VicinalData:
     forced_acceptances: int
 
 
-def synthesize(X, y, rng, seed, K=10, gamma=0.5):
+def synthesize(X, y, rng, seed, K=10, gamma=0.5, *, cv_X=None, cv_y=None):
     n = len(y)
     if n < 5:
         raise ValueError("At least five training samples are needed for five-fold CV")
+    if (cv_X is None) != (cv_y is None):
+        raise ValueError("cv_X and cv_y must be provided together")
+    if cv_X is None:
+        cv_X, cv_y = X, y
+    cv_X, cv_y = np.asarray(cv_X), np.asarray(cv_y)
+    if cv_X.shape != X.shape or cv_y.shape != y.shape:
+        raise ValueError("CV data must have the same shape and order as training data")
     estimator = ExtraTreesRegressor(n_estimators=100, random_state=seed, n_jobs=1)
+    cv_estimator = TransformedTargetRegressor(
+        regressor=make_pipeline(StandardScaler(), estimator),
+        transformer=StandardScaler())
     cv = KFold(n_splits=5, shuffle=True, random_state=seed)
-    score = float(np.mean(cross_val_score(estimator, X, y, cv=cv, scoring="r2", n_jobs=1)))
+    score = float(np.mean(cross_val_score(
+        cv_estimator, cv_X, cv_y, cv=cv, scoring="r2", n_jobs=1, error_score="raise")))
     if not np.isfinite(score):
         raise ValueError("Extra Trees CV R² is not finite")
     tau, mu = (1, 0.05) if score >= 0.5 else (10, np.inf)

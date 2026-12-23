@@ -68,7 +68,8 @@ def run(datasets, seeds, generations, output):
             for label, model in models:
                 print(f"{name}, seed={seed}, {label}", flush=True)
                 start = perf_counter()
-                model.fit(data.X_train, data.y_train)
+                model.fit(data.X_train, data.y_train,
+                          cv_X=data.X_train_raw, cv_y=data.y_train_raw)
                 prediction = data.test_predictions(model.predict(data.X_test))
                 elapsed = perf_counter() - start
                 vicinal = model.vicinal
