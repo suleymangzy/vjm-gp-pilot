@@ -1,0 +1,169 @@
+{
+  "dataset": "1028_SWD",
+  "seed": 4,
+  "test_r2": 0.327644474563211,
+  "o1": 0.5438058455530406,
+  "o2": 0.00032212213887884553,
+  "tau": 10,
+  "n_trees": 1,
+  "total_tree_evals": 38256,
+  "intercept": 0.05950645971607674,
+  "trees": [
+    {
+      "expression": "add(add(add(add(mul(c0x1.3d254287bea2cp-2,sub(add(max(x1,x1),sub(aq(x2,x4),sub(c-0x1.60da03c6e36f0p-4,x9))),square(c0x1.da471040ff484p-1))),x2),x9),x7),x4)",
+      "tree": {
+        "op": "add",
+        "value": null,
+        "children": [
+          {
+            "op": "x",
+            "value": 4,
+            "children": []
+          },
+          {
+            "op": "add",
+            "value": null,
+            "children": [
+              {
+                "op": "x",
+                "value": 7,
+                "children": []
+              },
+              {
+                "op": "add",
+                "value": null,
+                "children": [
+                  {
+                    "op": "add",
+                    "value": null,
+                    "children": [
+                      {
+                        "op": "x",
+                        "value": 2,
+                        "children": []
+                      },
+                      {
+                        "op": "mul",
+                        "value": null,
+                        "children": [
+                          {
+                            "op": "sub",
+                            "value": null,
+                            "children": [
+                              {
+                                "op": "add",
+                                "value": null,
+                                "children": [
+                                  {
+                                    "op": "max",
+                                    "value": null,
+                                    "children": [
+                                      {
+                                        "op": "x",
+                                        "value": 1,
+                                        "children": []
+                                      },
+                                      {
+                                        "op": "x",
+                                        "value": 1,
+                                        "children": []
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "op": "sub",
+                                    "value": null,
+                                    "children": [
+                                      {
+                                        "op": "aq",
+                                        "value": null,
+                                        "children": [
+                                          {
+                                            "op": "x",
+                                            "value": 2,
+                                            "children": []
+                                          },
+                                          {
+                                            "op": "x",
+                                            "value": 4,
+                                            "children": []
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "op": "sub",
+                                        "value": null,
+                                        "children": [
+                                          {
+                                            "op": "const",
+                                            "value": -0.08614541507105478,
+                                            "children": []
+                                          },
+                                          {
+                                            "op": "x",
+                                            "value": 9,
+                                            "children": []
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "op": "square",
+                                "value": null,
+                                "children": [
+                                  {
+                                    "op": "const",
+                                    "value": 0.9263234214155465,
+                                    "children": []
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "op": "const",
+                            "value": 0.3097124476768467,
+                            "children": []
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "op": "x",
+                    "value": 9,
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "ridge_weight": 0.25368208813056925,
+      "structural_kind": "nonlinear",
+      "operators": [
+        "add",
+        "aq",
+        "max",
+        "mul",
+        "square",
+        "sub"
+      ],
+      "degeneracies": [
+        "max: identical arguments",
+        "square: all arguments constant",
+        "mul: constant factor"
+      ]
+    }
+  ],
+  "train_r2_linear_approx": 0.9997575794465942,
+  "test_r2_linear_approx": 0.9996436700133198,
+  "r2_linear_approx": 0.9996436700133198,
+  "max_abs_residual": 0.03967807266157486,
+  "effectively_linear": false,
+  "combined_r2_linear_approx": 0.99965559244213
+}

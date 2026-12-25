@@ -1,0 +1,199 @@
+{
+  "dataset": "574_house_16H",
+  "seed": 2,
+  "test_r2": 0.04527788502121188,
+  "o1": 0.7348726845182492,
+  "o2": 3.241725282392595e-32,
+  "tau": 10,
+  "n_trees": 1,
+  "total_tree_evals": 54620,
+  "intercept": -0.1305010441710635,
+  "trees": [
+    {
+      "expression": "add(mul(add(min(c0x1.02a97d47a83c0p-3,log(c0x1.2aee36e683e08p-2)),mul(neg(c-0x1.7c5e849415d76p-1),sub(add(mul(neg(log(c0x1.2aee36e683e08p-2)),sub(sub(x13,x10),x10)),sub(x13,c-0x1.7c5e849415d76p-1)),x0))),neg(c-0x1.7c5e849415d76p-1)),x4)",
+      "tree": {
+        "op": "add",
+        "value": null,
+        "children": [
+          {
+            "op": "mul",
+            "value": null,
+            "children": [
+              {
+                "op": "add",
+                "value": null,
+                "children": [
+                  {
+                    "op": "mul",
+                    "value": null,
+                    "children": [
+                      {
+                        "op": "sub",
+                        "value": null,
+                        "children": [
+                          {
+                            "op": "add",
+                            "value": null,
+                            "children": [
+                              {
+                                "op": "mul",
+                                "value": null,
+                                "children": [
+                                  {
+                                    "op": "sub",
+                                    "value": null,
+                                    "children": [
+                                      {
+                                        "op": "sub",
+                                        "value": null,
+                                        "children": [
+                                          {
+                                            "op": "x",
+                                            "value": 13,
+                                            "children": []
+                                          },
+                                          {
+                                            "op": "x",
+                                            "value": 10,
+                                            "children": []
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "op": "x",
+                                        "value": 10,
+                                        "children": []
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "op": "neg",
+                                    "value": null,
+                                    "children": [
+                                      {
+                                        "op": "log",
+                                        "value": null,
+                                        "children": [
+                                          {
+                                            "op": "const",
+                                            "value": 0.2919243410296706,
+                                            "children": []
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "op": "sub",
+                                "value": null,
+                                "children": [
+                                  {
+                                    "op": "x",
+                                    "value": 13,
+                                    "children": []
+                                  },
+                                  {
+                                    "op": "const",
+                                    "value": -0.7429086142318926,
+                                    "children": []
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "op": "x",
+                            "value": 0,
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "op": "neg",
+                        "value": null,
+                        "children": [
+                          {
+                            "op": "const",
+                            "value": -0.7429086142318926,
+                            "children": []
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "op": "min",
+                    "value": null,
+                    "children": [
+                      {
+                        "op": "const",
+                        "value": 0.12629983782701792,
+                        "children": []
+                      },
+                      {
+                        "op": "log",
+                        "value": null,
+                        "children": [
+                          {
+                            "op": "const",
+                            "value": 0.2919243410296706,
+                            "children": []
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "op": "neg",
+                "value": null,
+                "children": [
+                  {
+                    "op": "const",
+                    "value": -0.7429086142318926,
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "op": "x",
+            "value": 4,
+            "children": []
+          }
+        ]
+      },
+      "ridge_weight": -0.2585763853194486,
+      "structural_kind": "affine",
+      "operators": [
+        "add",
+        "log",
+        "min",
+        "mul",
+        "neg",
+        "sub"
+      ],
+      "degeneracies": [
+        "log: all arguments constant",
+        "neg: all arguments constant",
+        "mul: constant factor",
+        "neg: all arguments constant",
+        "mul: constant factor",
+        "log: all arguments constant",
+        "min: all arguments constant",
+        "neg: all arguments constant",
+        "mul: constant factor"
+      ]
+    }
+  ],
+  "train_r2_linear_approx": 1.0,
+  "test_r2_linear_approx": 1.0,
+  "r2_linear_approx": 1.0,
+  "max_abs_residual": 2.088025212287903e-05,
+  "effectively_linear": true,
+  "combined_r2_linear_approx": 1.0
+}

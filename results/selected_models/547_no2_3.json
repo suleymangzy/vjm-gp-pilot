@@ -1,0 +1,521 @@
+{
+  "dataset": "547_no2",
+  "seed": 3,
+  "test_r2": 0.44474265830849724,
+  "o1": 0.31701328295908,
+  "o2": 0.0574964584074598,
+  "tau": 1,
+  "n_trees": 3,
+  "total_tree_evals": 48190,
+  "intercept": 0.014661869503204925,
+  "trees": [
+    {
+      "expression": "add(add(cos(x0),sub(add(max(max(sub(x3,x2),x0),sub(max(x0,x0),x2)),sub(x2,sub(max(sub(x3,add(x3,x5)),x1),c-0x1.a5bd87c54dd14p-2))),x2)),x6)",
+      "tree": {
+        "op": "add",
+        "value": null,
+        "children": [
+          {
+            "op": "x",
+            "value": 6,
+            "children": []
+          },
+          {
+            "op": "add",
+            "value": null,
+            "children": [
+              {
+                "op": "cos",
+                "value": null,
+                "children": [
+                  {
+                    "op": "x",
+                    "value": 0,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "op": "sub",
+                "value": null,
+                "children": [
+                  {
+                    "op": "add",
+                    "value": null,
+                    "children": [
+                      {
+                        "op": "sub",
+                        "value": null,
+                        "children": [
+                          {
+                            "op": "x",
+                            "value": 2,
+                            "children": []
+                          },
+                          {
+                            "op": "sub",
+                            "value": null,
+                            "children": [
+                              {
+                                "op": "max",
+                                "value": null,
+                                "children": [
+                                  {
+                                    "op": "x",
+                                    "value": 1,
+                                    "children": []
+                                  },
+                                  {
+                                    "op": "sub",
+                                    "value": null,
+                                    "children": [
+                                      {
+                                        "op": "x",
+                                        "value": 3,
+                                        "children": []
+                                      },
+                                      {
+                                        "op": "add",
+                                        "value": null,
+                                        "children": [
+                                          {
+                                            "op": "x",
+                                            "value": 3,
+                                            "children": []
+                                          },
+                                          {
+                                            "op": "x",
+                                            "value": 5,
+                                            "children": []
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "op": "const",
+                                "value": -0.4118558134245671,
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "op": "max",
+                        "value": null,
+                        "children": [
+                          {
+                            "op": "max",
+                            "value": null,
+                            "children": [
+                              {
+                                "op": "x",
+                                "value": 0,
+                                "children": []
+                              },
+                              {
+                                "op": "sub",
+                                "value": null,
+                                "children": [
+                                  {
+                                    "op": "x",
+                                    "value": 3,
+                                    "children": []
+                                  },
+                                  {
+                                    "op": "x",
+                                    "value": 2,
+                                    "children": []
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "op": "sub",
+                            "value": null,
+                            "children": [
+                              {
+                                "op": "max",
+                                "value": null,
+                                "children": [
+                                  {
+                                    "op": "x",
+                                    "value": 0,
+                                    "children": []
+                                  },
+                                  {
+                                    "op": "x",
+                                    "value": 0,
+                                    "children": []
+                                  }
+                                ]
+                              },
+                              {
+                                "op": "x",
+                                "value": 2,
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "op": "x",
+                    "value": 2,
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "ridge_weight": 0.1756044801493561,
+      "structural_kind": "nonlinear",
+      "operators": [
+        "add",
+        "cos",
+        "max",
+        "sub"
+      ],
+      "degeneracies": [
+        "max: identical arguments"
+      ]
+    },
+    {
+      "expression": "add(max(max(sub(x3,x2),x0),sub(x5,x2)),max(x0,x0))",
+      "tree": {
+        "op": "add",
+        "value": null,
+        "children": [
+          {
+            "op": "max",
+            "value": null,
+            "children": [
+              {
+                "op": "x",
+                "value": 0,
+                "children": []
+              },
+              {
+                "op": "x",
+                "value": 0,
+                "children": []
+              }
+            ]
+          },
+          {
+            "op": "max",
+            "value": null,
+            "children": [
+              {
+                "op": "max",
+                "value": null,
+                "children": [
+                  {
+                    "op": "x",
+                    "value": 0,
+                    "children": []
+                  },
+                  {
+                    "op": "sub",
+                    "value": null,
+                    "children": [
+                      {
+                        "op": "x",
+                        "value": 3,
+                        "children": []
+                      },
+                      {
+                        "op": "x",
+                        "value": 2,
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "op": "sub",
+                "value": null,
+                "children": [
+                  {
+                    "op": "x",
+                    "value": 5,
+                    "children": []
+                  },
+                  {
+                    "op": "x",
+                    "value": 2,
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "ridge_weight": 0.4555459465027101,
+      "structural_kind": "nonlinear",
+      "operators": [
+        "add",
+        "max",
+        "sub"
+      ],
+      "degeneracies": [
+        "max: identical arguments"
+      ]
+    },
+    {
+      "expression": "sub(add(add(max(max(sub(max(sub(x3,add(x3,x5)),x1),c-0x1.a5bd87c54dd14p-2),x0),x5),x5),x1),sub(add(abs(x0),x0),max(add(sqrt(max(sub(max(x0,x5),x2),x2)),sub(c0x1.b57ea9d272f20p-4,x1)),max(sub(x3,x2),x0))))",
+      "tree": {
+        "op": "sub",
+        "value": null,
+        "children": [
+          {
+            "op": "add",
+            "value": null,
+            "children": [
+              {
+                "op": "x",
+                "value": 1,
+                "children": []
+              },
+              {
+                "op": "add",
+                "value": null,
+                "children": [
+                  {
+                    "op": "x",
+                    "value": 5,
+                    "children": []
+                  },
+                  {
+                    "op": "max",
+                    "value": null,
+                    "children": [
+                      {
+                        "op": "max",
+                        "value": null,
+                        "children": [
+                          {
+                            "op": "x",
+                            "value": 0,
+                            "children": []
+                          },
+                          {
+                            "op": "sub",
+                            "value": null,
+                            "children": [
+                              {
+                                "op": "max",
+                                "value": null,
+                                "children": [
+                                  {
+                                    "op": "x",
+                                    "value": 1,
+                                    "children": []
+                                  },
+                                  {
+                                    "op": "sub",
+                                    "value": null,
+                                    "children": [
+                                      {
+                                        "op": "x",
+                                        "value": 3,
+                                        "children": []
+                                      },
+                                      {
+                                        "op": "add",
+                                        "value": null,
+                                        "children": [
+                                          {
+                                            "op": "x",
+                                            "value": 3,
+                                            "children": []
+                                          },
+                                          {
+                                            "op": "x",
+                                            "value": 5,
+                                            "children": []
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "op": "const",
+                                "value": -0.4118558134245671,
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "op": "x",
+                        "value": 5,
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "op": "sub",
+            "value": null,
+            "children": [
+              {
+                "op": "add",
+                "value": null,
+                "children": [
+                  {
+                    "op": "x",
+                    "value": 0,
+                    "children": []
+                  },
+                  {
+                    "op": "abs",
+                    "value": null,
+                    "children": [
+                      {
+                        "op": "x",
+                        "value": 0,
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "op": "max",
+                "value": null,
+                "children": [
+                  {
+                    "op": "max",
+                    "value": null,
+                    "children": [
+                      {
+                        "op": "x",
+                        "value": 0,
+                        "children": []
+                      },
+                      {
+                        "op": "sub",
+                        "value": null,
+                        "children": [
+                          {
+                            "op": "x",
+                            "value": 3,
+                            "children": []
+                          },
+                          {
+                            "op": "x",
+                            "value": 2,
+                            "children": []
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "op": "add",
+                    "value": null,
+                    "children": [
+                      {
+                        "op": "sub",
+                        "value": null,
+                        "children": [
+                          {
+                            "op": "const",
+                            "value": 0.10681024872536371,
+                            "children": []
+                          },
+                          {
+                            "op": "x",
+                            "value": 1,
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "op": "sqrt",
+                        "value": null,
+                        "children": [
+                          {
+                            "op": "max",
+                            "value": null,
+                            "children": [
+                              {
+                                "op": "x",
+                                "value": 2,
+                                "children": []
+                              },
+                              {
+                                "op": "sub",
+                                "value": null,
+                                "children": [
+                                  {
+                                    "op": "max",
+                                    "value": null,
+                                    "children": [
+                                      {
+                                        "op": "x",
+                                        "value": 5,
+                                        "children": []
+                                      },
+                                      {
+                                        "op": "x",
+                                        "value": 0,
+                                        "children": []
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "op": "x",
+                                    "value": 2,
+                                    "children": []
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "ridge_weight": -0.22247372363244225,
+      "structural_kind": "nonlinear",
+      "operators": [
+        "abs",
+        "add",
+        "max",
+        "sqrt",
+        "sub"
+      ],
+      "degeneracies": []
+    }
+  ],
+  "train_r2_linear_approx": 0.8776408758540195,
+  "test_r2_linear_approx": 0.8434255604224045,
+  "r2_linear_approx": 0.8434255604224045,
+  "max_abs_residual": 0.8764191624394728,
+  "effectively_linear": false,
+  "combined_r2_linear_approx": 0.849921797295284
+}

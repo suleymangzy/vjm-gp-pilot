@@ -1,0 +1,352 @@
+{
+  "dataset": "294_satellite_image",
+  "seed": 4,
+  "test_r2": 0.744321330720592,
+  "o1": 0.13279063519787002,
+  "o2": 0.0344742520331831,
+  "tau": 1,
+  "n_trees": 5,
+  "total_tree_evals": 62117,
+  "intercept": -0.32014115032537915,
+  "trees": [
+    {
+      "expression": "sub(aq(aq(c0x1.fc2b64d63412ap-1,x8),x25),x33)",
+      "tree": {
+        "op": "sub",
+        "value": null,
+        "children": [
+          {
+            "op": "aq",
+            "value": null,
+            "children": [
+              {
+                "op": "aq",
+                "value": null,
+                "children": [
+                  {
+                    "op": "const",
+                    "value": 0.9925185691336413,
+                    "children": []
+                  },
+                  {
+                    "op": "x",
+                    "value": 8,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "op": "x",
+                "value": 25,
+                "children": []
+              }
+            ]
+          },
+          {
+            "op": "x",
+            "value": 33,
+            "children": []
+          }
+        ]
+      },
+      "ridge_weight": 0.21090321781189264,
+      "structural_kind": "nonlinear",
+      "operators": [
+        "aq",
+        "sub"
+      ],
+      "degeneracies": []
+    },
+    {
+      "expression": "sub(x18,sub(x28,sub(sub(x18,aq(aq(x32,x28),x25)),x8)))",
+      "tree": {
+        "op": "sub",
+        "value": null,
+        "children": [
+          {
+            "op": "x",
+            "value": 18,
+            "children": []
+          },
+          {
+            "op": "sub",
+            "value": null,
+            "children": [
+              {
+                "op": "x",
+                "value": 28,
+                "children": []
+              },
+              {
+                "op": "sub",
+                "value": null,
+                "children": [
+                  {
+                    "op": "sub",
+                    "value": null,
+                    "children": [
+                      {
+                        "op": "x",
+                        "value": 18,
+                        "children": []
+                      },
+                      {
+                        "op": "aq",
+                        "value": null,
+                        "children": [
+                          {
+                            "op": "aq",
+                            "value": null,
+                            "children": [
+                              {
+                                "op": "x",
+                                "value": 32,
+                                "children": []
+                              },
+                              {
+                                "op": "x",
+                                "value": 28,
+                                "children": []
+                              }
+                            ]
+                          },
+                          {
+                            "op": "x",
+                            "value": 25,
+                            "children": []
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "op": "x",
+                    "value": 8,
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "ridge_weight": -0.10309361950312664,
+      "structural_kind": "nonlinear",
+      "operators": [
+        "aq",
+        "sub"
+      ],
+      "degeneracies": []
+    },
+    {
+      "expression": "min(aq(c0x1.b8253e7a437e0p-2,log(sub(x18,x32))),sub(x22,aq(aq(aq(x32,sub(log(sub(log(x8),aq(x22,x18))),x4)),aq(x32,x22)),cos(log(sub(c0x1.34d67ca841d20p-4,x32))))))",
+      "tree": {
+        "op": "min",
+        "value": null,
+        "children": [
+          {
+            "op": "sub",
+            "value": null,
+            "children": [
+              {
+                "op": "x",
+                "value": 22,
+                "children": []
+              },
+              {
+                "op": "aq",
+                "value": null,
+                "children": [
+                  {
+                    "op": "aq",
+                    "value": null,
+                    "children": [
+                      {
+                        "op": "aq",
+                        "value": null,
+                        "children": [
+                          {
+                            "op": "x",
+                            "value": 32,
+                            "children": []
+                          },
+                          {
+                            "op": "sub",
+                            "value": null,
+                            "children": [
+                              {
+                                "op": "log",
+                                "value": null,
+                                "children": [
+                                  {
+                                    "op": "sub",
+                                    "value": null,
+                                    "children": [
+                                      {
+                                        "op": "log",
+                                        "value": null,
+                                        "children": [
+                                          {
+                                            "op": "x",
+                                            "value": 8,
+                                            "children": []
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "op": "aq",
+                                        "value": null,
+                                        "children": [
+                                          {
+                                            "op": "x",
+                                            "value": 22,
+                                            "children": []
+                                          },
+                                          {
+                                            "op": "x",
+                                            "value": 18,
+                                            "children": []
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "op": "x",
+                                "value": 4,
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "op": "aq",
+                        "value": null,
+                        "children": [
+                          {
+                            "op": "x",
+                            "value": 32,
+                            "children": []
+                          },
+                          {
+                            "op": "x",
+                            "value": 22,
+                            "children": []
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "op": "cos",
+                    "value": null,
+                    "children": [
+                      {
+                        "op": "log",
+                        "value": null,
+                        "children": [
+                          {
+                            "op": "sub",
+                            "value": null,
+                            "children": [
+                              {
+                                "op": "const",
+                                "value": 0.07539986318817116,
+                                "children": []
+                              },
+                              {
+                                "op": "x",
+                                "value": 32,
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "op": "aq",
+            "value": null,
+            "children": [
+              {
+                "op": "const",
+                "value": 0.4298295747875027,
+                "children": []
+              },
+              {
+                "op": "log",
+                "value": null,
+                "children": [
+                  {
+                    "op": "sub",
+                    "value": null,
+                    "children": [
+                      {
+                        "op": "x",
+                        "value": 18,
+                        "children": []
+                      },
+                      {
+                        "op": "x",
+                        "value": 32,
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "ridge_weight": -0.821883391495384,
+      "structural_kind": "nonlinear",
+      "operators": [
+        "aq",
+        "cos",
+        "log",
+        "min",
+        "sub"
+      ],
+      "degeneracies": []
+    },
+    {
+      "expression": "x25",
+      "tree": {
+        "op": "x",
+        "value": 25,
+        "children": []
+      },
+      "ridge_weight": -0.2300850068819421,
+      "structural_kind": "affine",
+      "operators": [],
+      "degeneracies": []
+    },
+    {
+      "expression": "x24",
+      "tree": {
+        "op": "x",
+        "value": 24,
+        "children": []
+      },
+      "ridge_weight": 0.39260215934992015,
+      "structural_kind": "affine",
+      "operators": [],
+      "degeneracies": []
+    }
+  ],
+  "train_r2_linear_approx": 0.9430670339883217,
+  "test_r2_linear_approx": 0.8450351649188838,
+  "r2_linear_approx": 0.8450351649188838,
+  "max_abs_residual": 3.967307797337906,
+  "effectively_linear": false,
+  "combined_r2_linear_approx": 0.84664008481463
+}

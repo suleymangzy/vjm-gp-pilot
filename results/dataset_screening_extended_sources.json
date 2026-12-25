@@ -1,0 +1,832 @@
+{
+  "auto_insurance_losses": {
+    "url": "https://raw.githubusercontent.com/EpistasisLab/pmlb/7c1f4bdc00136dc2e55c87fa6b8ba6e8af6d1a68/datasets/auto_insurance_losses/metadata.yaml",
+    "metadata": {
+      "dataset": "auto_insurance_losses",
+      "description": "This dataset comes from a 1985 auto imports dataset, which was combined with car insurance data. The original dataset can be used to predict several targets. Here we use the dataset to predict the normalised insurance loss of each car. Other datasets that are based on the same data are auto_insurance_price and auto_insurance_symboling. Compared to the original dataset, the symboling column was dropped, because these are not causally related to the target. In addition 41 instances with missing target values were removed. This leads to engine_location being invariant.",
+      "source": "https://archive-beta.ics.uci.edu/ml/datasets/automobile",
+      "publication": "Dua D, Graff C. UCI Machine Learning Repository. University of California, Irvine, School of Information and Computer Sciences; 2019. http://archive.ics.uci.edu/ml",
+      "license": "CC BY 4.0",
+      "task": "regression",
+      "keywords": [
+        "insurance",
+        "financial",
+        "vehicle"
+      ],
+      "target": {
+        "type": "continuous",
+        "description": "Relative average loss per insured vehicle. Values are normalised within car size categories, e.g. small, station, and sports."
+      },
+      "features": [
+        {
+          "name": "make",
+          "type": "categorical",
+          "description": "Car brand.",
+          "code": "0 = audi, 1 = bmw, 2 = chevrolet, 3 = dodge, 4 = honda, 5 = jaguar, 6 = mazda, 7 = mercedes-benz, 8 = mitsubishi, 9 = nissan, 10 = peugot, 11 = plymouth, 12 = porsche, 13 = saab, 14 = subaru, 15 = toyota, 16 = volkswagen, 17 = volvo"
+        },
+        {
+          "name": "fuel_type",
+          "type": "binary",
+          "description": "Fuel type.",
+          "code": "0 = diesel, 1 = gasoline"
+        },
+        {
+          "name": "aspiration",
+          "type": "binary",
+          "description": "Type of engine aspiration.",
+          "code": "0 = standard, 1 = turbo"
+        },
+        {
+          "name": "number_of_doors",
+          "type": "binary",
+          "description": "Number of passenger doors.",
+          "code": "0 = four, 1 = two"
+        },
+        {
+          "name": "body_style",
+          "type": "categorical",
+          "description": "Style of car body.",
+          "code": "0 = hardtop, 1 = wagon, 2 = sedan, 3 = hatchback, 4 = convertible"
+        },
+        {
+          "name": "drive_wheels",
+          "type": "categorical",
+          "description": "Drive wheel configuration.",
+          "code": "0 = four-wheel drive, 1 = front-wheel drive, 2 = rear-wheel drive"
+        },
+        {
+          "name": "engine_location",
+          "type": "categorical",
+          "description": "Engine location.",
+          "code": "0 = front"
+        },
+        {
+          "name": "wheel_base",
+          "type": "continuous",
+          "description": "Wheel base in inches."
+        },
+        {
+          "name": "length",
+          "type": "continuous",
+          "description": "Length of the car in inches."
+        },
+        {
+          "name": "width",
+          "type": "continuous",
+          "description": "Width of the car in inches."
+        },
+        {
+          "name": "height",
+          "type": "continuous",
+          "description": "Height of the car in inches."
+        },
+        {
+          "name": "curb_weight",
+          "type": "continuous",
+          "description": "Weight of the vehicle including standard equipment and consumables such as fuel and oil in lbs."
+        },
+        {
+          "name": "engine_type",
+          "type": "categorical",
+          "description": "Type of engine.",
+          "code": "0 = dohc, 1 = l, 2 = ohc, 3 = ohcf, 4 = ohcv, 5 = rotor"
+        },
+        {
+          "name": "number_of_cylinders",
+          "type": "ordinal",
+          "description": "Number of engine cylinders.",
+          "code": "0 = two, 1 = three, 2 = four, 3 = five, 4 = six, 5 = eight"
+        },
+        {
+          "name": "engine_size",
+          "type": "continuous",
+          "description": "Engine displacement in cubic inches."
+        },
+        {
+          "name": "fuel_system",
+          "type": "categorical",
+          "description": "Fuel delivery system.",
+          "code": "0 = 1bbl, 1 = 2bbl, 2 = 4bbl, 3 = idi, 4 = mfi, 5 = mpfi, 6 = spdi"
+        },
+        {
+          "name": "bore",
+          "type": "continuous",
+          "description": "Engine cylinder bore size in inches."
+        },
+        {
+          "name": "stroke",
+          "type": "continuous",
+          "description": "Engine piston stroke length in inches."
+        },
+        {
+          "name": "compression_ratio",
+          "type": "continuous",
+          "description": "Ratio between maximum and minimum volume of the combustion chamber during its cycle."
+        },
+        {
+          "name": "horsepower",
+          "type": "continuous",
+          "description": "Engine power output in horsepower units."
+        },
+        {
+          "name": "peak_rpm",
+          "type": "continuous",
+          "description": "Peak engine rotation speed in revolutions per minute."
+        },
+        {
+          "name": "city_mpg",
+          "type": "continuous",
+          "description": "Fuel efficiency in typical urban settings, in miles per gallon."
+        },
+        {
+          "name": "highway_mpg",
+          "type": "continuous",
+          "description": "Fuel efficiency in typical highway settings, in miles per gallon."
+        },
+        {
+          "name": "price",
+          "type": "continuous",
+          "description": "Market price of the car in US dollars."
+        }
+      ]
+    },
+    "excluded": false
+  },
+  "auto_insurance_price": {
+    "url": "https://raw.githubusercontent.com/EpistasisLab/pmlb/7c1f4bdc00136dc2e55c87fa6b8ba6e8af6d1a68/datasets/auto_insurance_price/metadata.yaml",
+    "metadata": {
+      "dataset": "auto_insurance_price",
+      "description": "This dataset comes from a 1985 auto imports dataset, which was combined with car insurance data. The original dataset can be used to predict several targets. Here we use the dataset to predict the price of each car. Other datasets that are based on the same data are auto_insurance_losses and auto_insurance_symboling. Compared to the original dataset, the symboling column was dropped, because these are not causally related to the target. In addition 4 instances with missing target values were removed.",
+      "source": "https://archive-beta.ics.uci.edu/ml/datasets/automobile",
+      "publication": "Dua D, Graff C. UCI Machine Learning Repository. University of California, Irvine, School of Information and Computer Sciences; 2019. http://archive.ics.uci.edu/ml",
+      "license": "CC BY 4.0",
+      "task": "regression",
+      "keywords": [
+        "financial",
+        "vehicle"
+      ],
+      "target": {
+        "type": "continuous",
+        "description": "Market price of the car in US dollars."
+      },
+      "features": [
+        {
+          "name": "make",
+          "type": "categorical",
+          "description": "Car brand.",
+          "code": "0 = alfa-romero, 1 = audi, 2 = bmw, 3 = chevrolet, 4 = dodge, 5 = honda, 6 = isuzu, 7 = jaguar, 8 = mazda, 9 = mercedes-benz, 10 = mercury, 11 = mitsubishi, 12 = nissan, 13 = peugot, 14 = plymouth, 15 = porsche, 16 = renault, 17 = saab, 18 = subaru, 19 = toyota, 20 = volkswagen, 21 = volvo"
+        },
+        {
+          "name": "fuel_type",
+          "type": "binary",
+          "description": "Fuel type.",
+          "code": "0 = diesel, 1 = gasoline"
+        },
+        {
+          "name": "aspiration",
+          "type": "binary",
+          "description": "Type of engine aspiration.",
+          "code": "0 = standard, 1 = turbo"
+        },
+        {
+          "name": "number_of_doors",
+          "type": "binary",
+          "description": "Number of passenger doors.",
+          "code": "0 = four, 1 = two"
+        },
+        {
+          "name": "body_style",
+          "type": "categorical",
+          "description": "Style of car body.",
+          "code": "0 = hardtop, 1 = wagon, 2 = sedan, 3 = hatchback, 4 = convertible"
+        },
+        {
+          "name": "drive_wheels",
+          "type": "categorical",
+          "description": "Drive wheel configuration.",
+          "code": "0 = four-wheel drive, 1 = front-wheel drive, 2 = rear-wheel drive"
+        },
+        {
+          "name": "engine_location",
+          "type": "binary",
+          "description": "Engine location.",
+          "code": "0 = front, 1 = rear"
+        },
+        {
+          "name": "wheel_base",
+          "type": "continuous",
+          "description": "Wheel base in inches."
+        },
+        {
+          "name": "length",
+          "type": "continuous",
+          "description": "Length of the car in inches."
+        },
+        {
+          "name": "width",
+          "type": "continuous",
+          "description": "Width of the car in inches."
+        },
+        {
+          "name": "height",
+          "type": "continuous",
+          "description": "Height of the car in inches."
+        },
+        {
+          "name": "curb_weight",
+          "type": "continuous",
+          "description": "Weight of the vehicle including standard equipment and consumables such as fuel and oil in lbs."
+        },
+        {
+          "name": "engine_type",
+          "type": "categorical",
+          "description": "Type of engine.",
+          "code": "0 = dohc, 1 = l, 2 = ohc, 3 = ohcf, 4 = ohcv, 5 = rotor"
+        },
+        {
+          "name": "number_of_cylinders",
+          "type": "ordinal",
+          "description": "Number of engine cylinders.",
+          "code": "0 = two, 1 = three, 2 = four, 3 = five, 4 = six, 5 = eight, 6 = twelve"
+        },
+        {
+          "name": "engine_size",
+          "type": "continuous",
+          "description": "Engine displacement in cubic inches."
+        },
+        {
+          "name": "fuel_system",
+          "type": "categorical",
+          "description": "Fuel delivery system.",
+          "code": "0 = 1bbl, 1 = 2bbl, 2 = 4bbl, 3 = idi, 4 = mfi, 5 = mpfi, 6 = spdi, 7 = spfi"
+        },
+        {
+          "name": "bore",
+          "type": "continuous",
+          "description": "Engine cylinder bore size in inches."
+        },
+        {
+          "name": "stroke",
+          "type": "continuous",
+          "description": "Engine piston stroke length in inches."
+        },
+        {
+          "name": "compression_ratio",
+          "type": "continuous",
+          "description": "Ratio between maximum and minimum volume of the combustion chamber during its cycle."
+        },
+        {
+          "name": "horsepower",
+          "type": "continuous",
+          "description": "Engine power output in horsepower units."
+        },
+        {
+          "name": "peak_rpm",
+          "type": "continuous",
+          "description": "Peak engine rotation speed in revolutions per minute."
+        },
+        {
+          "name": "city_mpg",
+          "type": "continuous",
+          "description": "Fuel efficiency in typical urban settings, in miles per gallon."
+        },
+        {
+          "name": "highway_mpg",
+          "type": "continuous",
+          "description": "Fuel efficiency in typical highway settings, in miles per gallon."
+        }
+      ]
+    },
+    "excluded": false
+  },
+  "first_principles_absorption": {
+    "url": "https://raw.githubusercontent.com/EpistasisLab/pmlb/7c1f4bdc00136dc2e55c87fa6b8ba6e8af6d1a68/datasets/first_principles_absorption/metadata.yaml",
+    "metadata": {
+      "dataset": "first_principles_absorption",
+      "description": "A real-world dataset containing the absorption of light for a solution containing a specific molecule at different levels of concentration. The original publication has data for 4 different molecules, and here we include data from only one of them (`real_data/absorption/examples/example0.csv`), the one with highest number of samples. \n",
+      "source": "publication repository https://github.com/erusseil/MvSR-analysis",
+      "publication": "Etienne Russeil, Fabricio Olivetti de Franca, Konstantin Malanchev, Bogdan Burlacu, Emille Ishida, Marion Leroux, Clément Michelin, Guillaume Moinard, and Emmanuel Gangler. 2024. Multiview Symbolic Regression. In Proceedings of the Genetic and Evolutionary Computation Conference (GECCO '24). Association for Computing Machinery, New York, NY, USA, 961-970. https://doi.org/10.1145/3638529.3654087",
+      "task": "regression",
+      "keywords": [
+        "symbolic regression",
+        "physics",
+        "first principles"
+      ],
+      "target": {
+        "type": "continuous",
+        "description": "Absorption, the amount of light absorbed by the solution"
+      },
+      "features": [
+        {
+          "name": "Xaxis0",
+          "type": "continuous",
+          "description": "Concentration (mol/L)"
+        }
+      ]
+    },
+    "excluded": false
+  },
+  "first_principles_bode": {
+    "url": "https://raw.githubusercontent.com/EpistasisLab/pmlb/7c1f4bdc00136dc2e55c87fa6b8ba6e8af6d1a68/datasets/first_principles_bode/metadata.yaml",
+    "metadata": {
+      "dataset": "first_principles_bode",
+      "description": "The Bode's law is a model for the distance of planets from the sun, given their order in the solar system.\n\nThe governing equation is given by:\n\na = 0.4 + 0.3 (2^n)\n\nData was taken from bonnet Contemplating Nature 1764, and planets Neptuno and Pluto are skipped.\n",
+      "source": "publication repository https://github.com/MilesCranmer/PySR",
+      "publication": "Interpretable machine learning for science with PySR and SymbolicRegression, CRANMER, Miles, arXiv preprint arXiv:2305.01582, 2023.",
+      "task": "regression",
+      "keywords": [
+        "symbolic regression",
+        "physics",
+        "first principles"
+      ],
+      "target": {
+        "type": "continuous",
+        "description": "semi-major axis, AU"
+      },
+      "features": [
+        {
+          "name": "n",
+          "type": "categorical",
+          "description": "planet index"
+        }
+      ]
+    },
+    "excluded": false
+  },
+  "first_principles_hubble": {
+    "url": "https://raw.githubusercontent.com/EpistasisLab/pmlb/7c1f4bdc00136dc2e55c87fa6b8ba6e8af6d1a68/datasets/first_principles_hubble/metadata.yaml",
+    "metadata": {
+      "dataset": "first_principles_hubble",
+      "description": "The Hubble constant is a measure of the rate of expansion of the universe, measured as v = H_0 D, where v is the velocity of a galaxy, D is its distance from us, and H_0 is the Hubble constant (73.3 (km/s)/Mpc). \n",
+      "source": "publication repository https://github.com/MilesCranmer/PySR",
+      "publication": "Interpretable machine learning for science with PySR and SymbolicRegression, CRANMER, Miles, arXiv preprint arXiv:2305.01582, 2023.",
+      "task": "regression",
+      "keywords": [
+        "symbolic regression",
+        "physics",
+        "first principles"
+      ],
+      "target": {
+        "type": "continuous",
+        "description": "velocity, in km/s"
+      },
+      "features": [
+        {
+          "name": "D",
+          "type": "continuous",
+          "description": "distance of a galaxy from us (in million parsecs, Mpc)"
+        }
+      ]
+    },
+    "excluded": false
+  },
+  "first_principles_ideal_gas": {
+    "url": "https://raw.githubusercontent.com/EpistasisLab/pmlb/7c1f4bdc00136dc2e55c87fa6b8ba6e8af6d1a68/datasets/first_principles_ideal_gas/metadata.yaml",
+    "metadata": {
+      "dataset": "first_principles_ideal_gas",
+      "description": "The ideal dass law is a model for the pressure of an ideal gas, given it's temperature and volume.\n\nData was generated using the ideal gas law, with a range of parameters using the scripts in the publication repository.\n",
+      "source": "publication repository https://github.com/MilesCranmer/PySR",
+      "publication": "Interpretable machine learning for science with PySR and SymbolicRegression, CRANMER, Miles, arXiv preprint arXiv:2305.01582, 2023.",
+      "task": "regression",
+      "keywords": [
+        "symbolic regression",
+        "physics",
+        "first principles"
+      ],
+      "target": {
+        "type": "continuous",
+        "description": "pressure"
+      },
+      "features": [
+        {
+          "name": "n",
+          "type": "continuous",
+          "description": "number density"
+        },
+        {
+          "name": "T",
+          "type": "continuous",
+          "description": "temperature"
+        },
+        {
+          "name": "V",
+          "type": "continuous",
+          "description": "volume"
+        }
+      ]
+    },
+    "excluded": false
+  },
+  "first_principles_kepler": {
+    "url": "https://raw.githubusercontent.com/EpistasisLab/pmlb/7c1f4bdc00136dc2e55c87fa6b8ba6e8af6d1a68/datasets/first_principles_kepler/metadata.yaml",
+    "metadata": {
+      "dataset": "first_principles_kepler",
+      "description": "The Keppler dataset is based on the Kepler's third law of planetary motion. The features are the semi-major axis (a) and the period (P) of a planet's orbit, given by the equation:\n\nP^2 = k a^3\n\nEach row corresponds to a planet in the following order: Mercury, Venus, Earth, Mars, Jupiter, Saturn, and it is based on the data used by Kepler in 1618.\n",
+      "source": "publication repository https://github.com/MilesCranmer/PySR",
+      "publication": "Interpretable machine learning for science with PySR and SymbolicRegression, CRANMER, Miles, arXiv preprint arXiv:2305.01582, 2023.",
+      "task": "regression",
+      "keywords": [
+        "symbolic regression",
+        "physics",
+        "first principles"
+      ],
+      "target": {
+        "type": "continuous",
+        "description": "Period in days"
+      },
+      "features": [
+        {
+          "name": "a",
+          "type": "continuous",
+          "description": "semi-major axis, AU"
+        }
+      ]
+    },
+    "excluded": false
+  },
+  "first_principles_leavitt": {
+    "url": "https://raw.githubusercontent.com/EpistasisLab/pmlb/7c1f4bdc00136dc2e55c87fa6b8ba6e8af6d1a68/datasets/first_principles_leavitt/metadata.yaml",
+    "metadata": {
+      "dataset": "first_principles_leavitt",
+      "description": "The Leavitt dataset models the relationship between the luminosity of a star and its period. The dataset is based on the Leavitt Law.\n\nThe data was taken from 1912 paper by Leavitt. y-axis is magnitude at maxima and minima. x-axis is logarithm of period in days.\n",
+      "source": "publication repository https://github.com/MilesCranmer/PySR",
+      "publication": "Interpretable machine learning for science with PySR and SymbolicRegression, CRANMER, Miles, arXiv preprint arXiv:2305.01582, 2023.",
+      "task": "regression",
+      "keywords": [
+        "symbolic regression",
+        "physics",
+        "first principles"
+      ],
+      "target": {
+        "type": "continuous",
+        "description": "Magnitude"
+      },
+      "features": [
+        {
+          "name": "logP",
+          "type": "continuous",
+          "description": "Logarithm of period in days"
+        }
+      ]
+    },
+    "excluded": false
+  },
+  "first_principles_newton": {
+    "url": "https://raw.githubusercontent.com/EpistasisLab/pmlb/7c1f4bdc00136dc2e55c87fa6b8ba6e8af6d1a68/datasets/first_principles_newton/metadata.yaml",
+    "metadata": {
+      "dataset": "first_principles_newton",
+      "description": "The Newton's law of gravitation is a model for the gravitational force between two bodies, given their masses and distance.\n\nData was synthetically generated using the Newton's law of gravitation, with a range of parameters using the scripts in the publication repository.\n",
+      "source": "publication repository https://github.com/MilesCranmer/PySR",
+      "publication": "Interpretable machine learning for science with PySR and SymbolicRegression, CRANMER, Miles, arXiv preprint arXiv:2305.01582, 2023.",
+      "task": "regression",
+      "keywords": [
+        "symbolic regression",
+        "physics",
+        "first principles"
+      ],
+      "target": {
+        "type": "continuous",
+        "description": "x-component of force"
+      },
+      "features": [
+        {
+          "name": "r",
+          "type": "continuous",
+          "description": "distance in m"
+        },
+        {
+          "name": "m1",
+          "type": "continuous",
+          "description": "mass of first object, kg"
+        },
+        {
+          "name": "m2",
+          "type": "continuous",
+          "description": "mass of second object, kg"
+        }
+      ]
+    },
+    "excluded": true
+  },
+  "first_principles_planck": {
+    "url": "https://raw.githubusercontent.com/EpistasisLab/pmlb/7c1f4bdc00136dc2e55c87fa6b8ba6e8af6d1a68/datasets/first_principles_planck/metadata.yaml",
+    "metadata": {
+      "dataset": "first_principles_planck",
+      "description": "The Planck's law is a model for the spectral radiance of a black body, given it's temperature and frequency.\n\nData was synthetically generated using the Planck's law, with a range of parameters using the scripts in the publication repository.\n",
+      "source": "publication repository https://github.com/MilesCranmer/PySR",
+      "publication": "Interpretable machine learning for science with PySR and SymbolicRegression, CRANMER, Miles, arXiv preprint arXiv:2305.01582, 2023.",
+      "task": "regression",
+      "keywords": [
+        "symbolic regression",
+        "physics",
+        "first principles"
+      ],
+      "target": {
+        "type": "continuous",
+        "description": "spectral radiance"
+      },
+      "features": [
+        {
+          "name": "nu",
+          "type": "continuous",
+          "description": "frequency in Hz"
+        },
+        {
+          "name": "T",
+          "type": "continuous",
+          "description": "temperature"
+        }
+      ]
+    },
+    "excluded": true
+  },
+  "first_principles_rydberg": {
+    "url": "https://raw.githubusercontent.com/EpistasisLab/pmlb/7c1f4bdc00136dc2e55c87fa6b8ba6e8af6d1a68/datasets/first_principles_rydberg/metadata.yaml",
+    "metadata": {
+      "dataset": "first_principles_rydberg",
+      "description": "The Rydberg formula is a model for the energy levels of an electron in a hydrogen atom.\n\nData was synthetically generated using the Rydberg formula, with a range of parameters using the scripts in the publication repository.\n",
+      "source": "publication repository https://github.com/MilesCranmer/PySR",
+      "publication": "Interpretable machine learning for science with PySR and SymbolicRegression, CRANMER, Miles, arXiv preprint arXiv:2305.01582, 2023.",
+      "task": "regression",
+      "keywords": [
+        "symbolic regression",
+        "physics",
+        "first principles"
+      ],
+      "target": {
+        "type": "continuous",
+        "description": "wavelength, m"
+      },
+      "features": [
+        {
+          "name": "n_1",
+          "type": "categorical",
+          "description": "principal quantum number"
+        },
+        {
+          "name": "n_2",
+          "type": "categorical",
+          "description": "principal wuantum number after the transition"
+        }
+      ]
+    },
+    "excluded": true
+  },
+  "first_principles_schechter": {
+    "url": "https://raw.githubusercontent.com/EpistasisLab/pmlb/7c1f4bdc00136dc2e55c87fa6b8ba6e8af6d1a68/datasets/first_principles_schechter/metadata.yaml",
+    "metadata": {
+      "dataset": "first_principles_schechter",
+      "description": "The Schechter function is a model for the density of galaxies, given it's luminosity.\n\nData was synthetically generated using the Schechter function, with a range of parameters using the scripts in the publication repository.\n",
+      "source": "publication repository https://github.com/MilesCranmer/PySR",
+      "publication": "Interpretable machine learning for science with PySR and SymbolicRegression, CRANMER, Miles, arXiv preprint arXiv:2305.01582, 2023.",
+      "task": "regression",
+      "keywords": [
+        "symbolic regression",
+        "physics",
+        "first principles"
+      ],
+      "target": {
+        "type": "continuous",
+        "description": "number density"
+      },
+      "features": [
+        {
+          "name": "L",
+          "type": "continuous",
+          "description": "luminosity"
+        }
+      ]
+    },
+    "excluded": true
+  },
+  "first_principles_supernovae_zg": {
+    "url": "https://raw.githubusercontent.com/EpistasisLab/pmlb/7c1f4bdc00136dc2e55c87fa6b8ba6e8af6d1a68/datasets/first_principles_supernovae_zg/metadata.yaml",
+    "metadata": {
+      "dataset": "first_principles_supernovae_zg",
+      "description": "A real-world dataset containing the normalized flux of a supernova explosion from ZTF Data Release 17. The original publication has data for 6 different events, and here we include data from only one of them (`real_data/supernovae/examples/example1.csv`). \n",
+      "source": "publication repository https://github.com/erusseil/MvSR-analysis",
+      "publication": "Etienne Russeil, Fabricio Olivetti de Franca, Konstantin Malanchev, Bogdan Burlacu, Emille Ishida, Marion Leroux, Clément Michelin, Guillaume Moinard, and Emmanuel Gangler. 2024. Multiview Symbolic Regression. In Proceedings of the Genetic and Evolutionary Computation Conference (GECCO '24). Association for Computing Machinery, New York, NY, USA, 961-970. https://doi.org/10.1145/3638529.3654087",
+      "task": "regression",
+      "keywords": [
+        "symbolic regression",
+        "physics",
+        "first principles"
+      ],
+      "target": {
+        "type": "continuous",
+        "description": "Normalized radiation flux over time"
+      },
+      "features": [
+        {
+          "name": "Xaxis0",
+          "type": "continuous",
+          "description": "Days after observed peak"
+        }
+      ]
+    },
+    "excluded": false
+  },
+  "first_principles_supernovae_zr": {
+    "url": "https://raw.githubusercontent.com/EpistasisLab/pmlb/7c1f4bdc00136dc2e55c87fa6b8ba6e8af6d1a68/datasets/first_principles_supernovae_zr/metadata.yaml",
+    "metadata": {
+      "dataset": "first_principles_supernovae_zr",
+      "description": "A real-world dataset containing the normalized flux of a supernova explosion from ZTF Data Release 17. The original publication has data for 6 different events, and here we include data from only one of them (`real_data/supernovae/examples/example2.csv`). \n",
+      "source": "publication repository https://github.com/erusseil/MvSR-analysis",
+      "publication": "Etienne Russeil, Fabricio Olivetti de Franca, Konstantin Malanchev, Bogdan Burlacu, Emille Ishida, Marion Leroux, Clément Michelin, Guillaume Moinard, and Emmanuel Gangler. 2024. Multiview Symbolic Regression. In Proceedings of the Genetic and Evolutionary Computation Conference (GECCO '24). Association for Computing Machinery, New York, NY, USA, 961-970. https://doi.org/10.1145/3638529.3654087",
+      "task": "regression",
+      "keywords": [
+        "symbolic regression",
+        "physics",
+        "first principles"
+      ],
+      "target": {
+        "type": "continuous",
+        "description": "Normalized radiation flux over time"
+      },
+      "features": [
+        {
+          "name": "Xaxis0",
+          "type": "continuous",
+          "description": "Days after observed peak"
+        }
+      ]
+    },
+    "excluded": false
+  },
+  "first_principles_tully_fisher": {
+    "url": "https://raw.githubusercontent.com/EpistasisLab/pmlb/7c1f4bdc00136dc2e55c87fa6b8ba6e8af6d1a68/datasets/first_principles_tully_fisher/metadata.yaml",
+    "metadata": {
+      "dataset": "first_principles_tully_fisher",
+      "description": "The Tully-Fisher relation is an empirical correlation between the luminosity of a spiral galaxy and its rotational velocity, named after astronomers Richard Tully and J. Richard Fisher, who first proposed it in 1977, based on physical principles.\nThe data was extracted from Fig. 5(a) of Tully and Fisher publication.\n\nThe original relation is: L \\propto \\Delta V(0)^{2.5}\n",
+      "source": "publication repository https://github.com/MilesCranmer/PySR",
+      "publication": "Interpretable machine learning for science with PySR and SymbolicRegression, CRANMER, Miles, arXiv preprint arXiv:2305.01582, 2023.",
+      "task": "regression",
+      "keywords": [
+        "symbolic regression",
+        "physics",
+        "first principles"
+      ],
+      "target": {
+        "type": "continuous",
+        "description": "luminosity"
+      },
+      "features": [
+        {
+          "name": "DV",
+          "type": "continuous",
+          "description": "rotational velocity"
+        }
+      ]
+    },
+    "excluded": false
+  },
+  "nikuradse_1": {
+    "url": "https://raw.githubusercontent.com/EpistasisLab/pmlb/7c1f4bdc00136dc2e55c87fa6b8ba6e8af6d1a68/datasets/nikuradse_1/metadata.yaml",
+    "metadata": {
+      "dataset": "nikuradse_1",
+      "description": "Predict the resistance for fluid flow in rough pipes based on the Nikuradse dataset.\n",
+      "source": "J. Nikuradse: Laws of Flow in Rough Pipes, Technical Memorandum 1292, National Advisory Committee for Aeronautics, 1950, (Translation of \"Strömungsgesetze in rauhen Rohren\", VDI-Forschungsheft 361, Beilage zu \"Forschung auf dem Gebiete des Ingenierswesens\" Ausgabe B Band 4, July/August 1933). Tables 2 to 8 and Figure 9.\n",
+      "publication": "Ignasi Reichardt, Jordi Pallarès, Marta Sales-Pardo, and Roger Guimerà: Bayesian Machine Scientist to Compare Data Collapses for the Nikuradse Dataset.  Phys. Rev. Lett. 124, 084503 - Published 27 February 2020 https://doi.org/10.1103/PhysRevLett.124.084503\n",
+      "task": "regression",
+      "keywords": [
+        "Physics",
+        "Flow"
+      ],
+      "target": {
+        "type": "continuous",
+        "description": "log of 100x resistance factor (log(100 lambda))",
+        "code": null
+      },
+      "features": [
+        {
+          "name": "r_k",
+          "type": "continuous",
+          "description": "relative roughness (r/k), r is the radius of the pipe, k is the average projection of roughness.",
+          "code": null,
+          "transform": null
+        },
+        {
+          "name": "log_Re",
+          "type": "continuous",
+          "description": "log of Reynolds number (log Re).",
+          "code": null,
+          "transform": null
+        }
+      ]
+    },
+    "excluded": false
+  },
+  "nikuradse_2": {
+    "url": "https://raw.githubusercontent.com/EpistasisLab/pmlb/7c1f4bdc00136dc2e55c87fa6b8ba6e8af6d1a68/datasets/nikuradse_2/metadata.yaml",
+    "metadata": {
+      "dataset": "nikuradse_2",
+      "description": "Predict the resistance for fluid flow in rough pipes based on the Nikuradse dataset. This dataset uses the Prandl collapse.\n",
+      "source": "J. Nikuradse: Laws of Flow in Rough Pipes, Technical Memorandum 1292, National Advisory Committee for Aeronautics, 1950, (Translation of \"Strömungsgesetze in rauhen Rohren\", VDI-Forschungsheft 361, Beilage zu \"Forschung auf dem Gebiete des Ingenieurswesens\" Ausgabe B Band 4, July/August 1933). Tables 2 to 8 and Figure 11.\n",
+      "publication": "Ignasi Reichardt, Jordi Pallarès, Marta Sales-Pardo, and Roger Guimerà: Bayesian Machine Scientist to Compare Data Collapses for the Nikuradse Dataset.  Phys. Rev. Lett. 124, 084503 - Published 27 February 2020 https://doi.org/10.1103/PhysRevLett.124.084503\n",
+      "task": "regression",
+      "keywords": [
+        "Physics",
+        "Flow"
+      ],
+      "target": {
+        "type": "continuous",
+        "description": "Prandl collapse for the resistance factor (1/sqrt(2) - 2 log(r/k)), r is the radius of the pipe, k is the average projection of roughness.\n",
+        "code": null
+      },
+      "features": [
+        {
+          "name": "log_v_k_nu",
+          "type": "continuous",
+          "description": "Input features for the Prandl collapse: log(v* k/nu), v* is the \"friction\" velocity, k is the average projection of roughness, nu is the kinematic velocity [cm^2 s^-1].\n",
+          "code": null,
+          "transform": null
+        }
+      ]
+    },
+    "excluded": false
+  },
+  "solar_flare": {
+    "url": "https://raw.githubusercontent.com/EpistasisLab/pmlb/7c1f4bdc00136dc2e55c87fa6b8ba6e8af6d1a68/datasets/solar_flare/metadata.yaml",
+    "metadata": {
+      "dataset": "solar_flare",
+      "description": "Solar flares are large eruptions on the surface of the sun. Though the mechanisms are not fully understood, flares typically occur in regions with complex magnetic field line arrangements such as those around sunspots. Minor sun flares are relatively common and their high-energy radiation and particle streams have little to no effect on Earth. Extreme sun flares are more rare, but considerably more disruptive to communications. This dataset consist of descriptions of regions with sunspots recorded in 1978, together with the number of flares originating from these reasons. Note that we here focus on predicting C-class flares, as M- and X-class flares are considerably more rare, and the number of instances would make it impossible to predict such flares.",
+      "source": [
+        "https://archive.ics.uci.edu/ml/datasets/solar+flare",
+        "Gary Bradshaw, University of Colorado Boulder"
+      ],
+      "publication": "Dua D, Graff C. UCI Machine Learning Repository. University of California, Irvine, School of Information and Computer Sciences; 2019. http://archive.ics.uci.edu/ml",
+      "license": "CC BY 4.0",
+      "task": "regression",
+      "keywords": [
+        "astronomy"
+      ],
+      "target": {
+        "type": "continuous",
+        "description": "Number of minor C-class solar flares detected."
+      },
+      "features": [
+        {
+          "name": "sunspot_group_configuration",
+          "type": "categorical",
+          "description": "In this dataset groups of sunspots are categorised according to the modified Zürich system The configuration of sunspots increases in complexity and size from A to G. Class A is a unipolar group without any penumbras, and usually the initial or final stage of a group of sunspots. Class B is bipolar group without any penumbras. Class D-F are bipolar groups of increasing sizes and complexity. Finally class H is a unipolar group with penumbra.",
+          "code": "0 = B, 1 = C, 2 = D, 3 = E, 4 = F, 5 = G, 6 = H"
+        },
+        {
+          "name": "sunspot_largest_spot",
+          "type": "categorical",
+          "description": "Classification of the penumbra of the largest spot. The penumbra is the region around the central dark region. For group configurations A and B, there is no penumbra (X). R indicates a rudamentary penumbra. S, A, H, K classes categorizes size and shape of the penumbra, with S and A being small, H and K being large S and H being symmetric, and A and K being asymmetric.",
+          "code": "0 = X, 1 = R, 2 = S, 3 = A, 4 = H, 5 = K"
+        },
+        {
+          "name": "sunspot_distribution",
+          "type": "categorical",
+          "description": "Classifies the distribution of spots. In the modified Zürich system this classification is based on the outermost prominent spots. These also called leading and following spots, based on their position with regard to the sun's rotation vector. For group configurations A and H, distribution is not defined (X). Open (O) means that there are few, if any, spots between leading and following spots. Intermediate (I) indicates that are numerous spots between leading and following spots, but these lack fully formed penumbra.Compact (C) indicates that are numerous spots between the leading and following spots, with at least one other mature spot.",
+          "code": "0 = X, 1 = O, 2 = I, 3 = C"
+        },
+        {
+          "name": "sunspot_activity",
+          "type": "binary",
+          "description": "Assessment of activity of a sunspot group.",
+          "code": "0 = reduced, 1 = unchanged"
+        },
+        {
+          "name": "sunspot_evolution",
+          "type": "categorical",
+          "description": "Assessment of the evolution of a sunspot group. Decay means that the sunspot group is becoming less pronounced. A growing sunspot region, on the other hand, becomes more pronounced, with more and larger sunspots and penumbra.",
+          "code": "0 = decay, 1 = stable, 2 = growth"
+        },
+        {
+          "name": "recent_flare_activity",
+          "type": "categorical",
+          "description": "Indicator of flares observed in the sunspot region in the past 24 hours.",
+          "code": "0 = up to C-class flares, 1 = one M-class flare, 2 = more than one M-class flare or X-class flare"
+        },
+        {
+          "name": "historically_complex_region",
+          "type": "binary",
+          "description": "Indicator of historical complexity of the sunspot group. The original description does not define when a sunspot group is considered to be complex, and what time period is considered. It may be assumed that complexity is assessed for the duration that the sunspot group existed up to the current observation.",
+          "code": "0 = yes, 1 = no"
+        },
+        {
+          "name": "historically_complex_region_recent",
+          "type": "binary",
+          "description": "Indicator of a sunspot region becoming complex within the current orbital rotation. Depending on the latitude of the group, this is a timeframe between roughly 25 (equator) and 38 days (polar region).",
+          "code": "0 = yes, 1 = no"
+        },
+        {
+          "name": "region_area",
+          "type": "binary",
+          "description": "Area of the sunspot group. It is not clear what cutoff is being used.",
+          "code": "0 = small, 1 = large"
+        },
+        {
+          "name": "largest_spot_area",
+          "type": "binary",
+          "description": "Area of the largest spot. In this dataset all largest spots are smaller than 5 degrees (diameter).",
+          "code": "0 = up to 5 degrees, 1 = over 5 degrees"
+        }
+      ]
+    },
+    "excluded": false
+  }
+}

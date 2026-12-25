@@ -1,0 +1,4 @@
+# These files are referenced by SHA-256; preserve their exact bytes.
+dataset_selection_protocol.md -text whitespace=cr-at-eol
+dataset_selection_extension.md -text whitespace=cr-at-eol
+pilot_original_gp.csv -text

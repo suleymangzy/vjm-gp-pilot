@@ -1,0 +1,776 @@
+{
+  "dataset": "547_no2",
+  "seed": 4,
+  "test_r2": 0.4293123013386776,
+  "o1": 0.2802997432015139,
+  "o2": 0.09315776122307878,
+  "tau": 1,
+  "n_trees": 7,
+  "total_tree_evals": 72013,
+  "intercept": -0.6970467808629398,
+  "trees": [
+    {
+      "expression": "aq(sub(sub(c-0x1.60cce02250934p-1,c0x1.52b2e0e3bb3a6p-1),x2),sin(aq(x3,aq(x1,c-0x1.f1ef004b27f10p-2))))",
+      "tree": {
+        "op": "aq",
+        "value": null,
+        "children": [
+          {
+            "op": "sub",
+            "value": null,
+            "children": [
+              {
+                "op": "sub",
+                "value": null,
+                "children": [
+                  {
+                    "op": "const",
+                    "value": -0.6890630761993521,
+                    "children": []
+                  },
+                  {
+                    "op": "const",
+                    "value": 0.6615209844581968,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "op": "x",
+                "value": 2,
+                "children": []
+              }
+            ]
+          },
+          {
+            "op": "sin",
+            "value": null,
+            "children": [
+              {
+                "op": "aq",
+                "value": null,
+                "children": [
+                  {
+                    "op": "x",
+                    "value": 3,
+                    "children": []
+                  },
+                  {
+                    "op": "aq",
+                    "value": null,
+                    "children": [
+                      {
+                        "op": "x",
+                        "value": 1,
+                        "children": []
+                      },
+                      {
+                        "op": "const",
+                        "value": -0.48626327952114057,
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "ridge_weight": 0.20158776090941757,
+      "structural_kind": "nonlinear",
+      "operators": [
+        "aq",
+        "sin",
+        "sub"
+      ],
+      "degeneracies": [
+        "sub: all arguments constant",
+        "aq: constant denominator argument"
+      ]
+    },
+    {
+      "expression": "add(aq(max(cos(square(x2)),x1),sin(aq(x0,add(aq(x3,c-0x1.60cce02250934p-1),x3)))),aq(x6,x1))",
+      "tree": {
+        "op": "add",
+        "value": null,
+        "children": [
+          {
+            "op": "aq",
+            "value": null,
+            "children": [
+              {
+                "op": "max",
+                "value": null,
+                "children": [
+                  {
+                    "op": "x",
+                    "value": 1,
+                    "children": []
+                  },
+                  {
+                    "op": "cos",
+                    "value": null,
+                    "children": [
+                      {
+                        "op": "square",
+                        "value": null,
+                        "children": [
+                          {
+                            "op": "x",
+                            "value": 2,
+                            "children": []
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "op": "sin",
+                "value": null,
+                "children": [
+                  {
+                    "op": "aq",
+                    "value": null,
+                    "children": [
+                      {
+                        "op": "x",
+                        "value": 0,
+                        "children": []
+                      },
+                      {
+                        "op": "add",
+                        "value": null,
+                        "children": [
+                          {
+                            "op": "aq",
+                            "value": null,
+                            "children": [
+                              {
+                                "op": "x",
+                                "value": 3,
+                                "children": []
+                              },
+                              {
+                                "op": "const",
+                                "value": -0.6890630761993521,
+                                "children": []
+                              }
+                            ]
+                          },
+                          {
+                            "op": "x",
+                            "value": 3,
+                            "children": []
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "op": "aq",
+            "value": null,
+            "children": [
+              {
+                "op": "x",
+                "value": 6,
+                "children": []
+              },
+              {
+                "op": "x",
+                "value": 1,
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      "ridge_weight": -0.13120320888995762,
+      "structural_kind": "nonlinear",
+      "operators": [
+        "add",
+        "aq",
+        "cos",
+        "max",
+        "sin",
+        "square"
+      ],
+      "degeneracies": [
+        "aq: constant denominator argument"
+      ]
+    },
+    {
+      "expression": "aq(x0,add(add(sub(sub(x2,x2),aq(x3,x2)),x0),x0))",
+      "tree": {
+        "op": "aq",
+        "value": null,
+        "children": [
+          {
+            "op": "x",
+            "value": 0,
+            "children": []
+          },
+          {
+            "op": "add",
+            "value": null,
+            "children": [
+              {
+                "op": "x",
+                "value": 0,
+                "children": []
+              },
+              {
+                "op": "add",
+                "value": null,
+                "children": [
+                  {
+                    "op": "x",
+                    "value": 0,
+                    "children": []
+                  },
+                  {
+                    "op": "sub",
+                    "value": null,
+                    "children": [
+                      {
+                        "op": "sub",
+                        "value": null,
+                        "children": [
+                          {
+                            "op": "x",
+                            "value": 2,
+                            "children": []
+                          },
+                          {
+                            "op": "x",
+                            "value": 2,
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "op": "aq",
+                        "value": null,
+                        "children": [
+                          {
+                            "op": "x",
+                            "value": 3,
+                            "children": []
+                          },
+                          {
+                            "op": "x",
+                            "value": 2,
+                            "children": []
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "ridge_weight": 1.0648256807266971,
+      "structural_kind": "nonlinear",
+      "operators": [
+        "add",
+        "aq",
+        "sub"
+      ],
+      "degeneracies": []
+    },
+    {
+      "expression": "mul(c0x1.e13fd631073acp-1,max(aq(max(aq(sub(sub(c0x1.40d779a98353cp-1,sub(aq(x0,x0),x3)),x2),aq(x6,add(add(x0,x6),x0))),sqrt(c-0x1.f1ef004b27f10p-2)),sin(c0x1.52b2e0e3bb3a6p-1)),sqrt(x0)))",
+      "tree": {
+        "op": "mul",
+        "value": null,
+        "children": [
+          {
+            "op": "max",
+            "value": null,
+            "children": [
+              {
+                "op": "aq",
+                "value": null,
+                "children": [
+                  {
+                    "op": "max",
+                    "value": null,
+                    "children": [
+                      {
+                        "op": "aq",
+                        "value": null,
+                        "children": [
+                          {
+                            "op": "sub",
+                            "value": null,
+                            "children": [
+                              {
+                                "op": "sub",
+                                "value": null,
+                                "children": [
+                                  {
+                                    "op": "const",
+                                    "value": 0.6266439456391377,
+                                    "children": []
+                                  },
+                                  {
+                                    "op": "sub",
+                                    "value": null,
+                                    "children": [
+                                      {
+                                        "op": "aq",
+                                        "value": null,
+                                        "children": [
+                                          {
+                                            "op": "x",
+                                            "value": 0,
+                                            "children": []
+                                          },
+                                          {
+                                            "op": "x",
+                                            "value": 0,
+                                            "children": []
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "op": "x",
+                                        "value": 3,
+                                        "children": []
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "op": "x",
+                                "value": 2,
+                                "children": []
+                              }
+                            ]
+                          },
+                          {
+                            "op": "aq",
+                            "value": null,
+                            "children": [
+                              {
+                                "op": "x",
+                                "value": 6,
+                                "children": []
+                              },
+                              {
+                                "op": "add",
+                                "value": null,
+                                "children": [
+                                  {
+                                    "op": "x",
+                                    "value": 0,
+                                    "children": []
+                                  },
+                                  {
+                                    "op": "add",
+                                    "value": null,
+                                    "children": [
+                                      {
+                                        "op": "x",
+                                        "value": 0,
+                                        "children": []
+                                      },
+                                      {
+                                        "op": "x",
+                                        "value": 6,
+                                        "children": []
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "op": "sqrt",
+                        "value": null,
+                        "children": [
+                          {
+                            "op": "const",
+                            "value": -0.48626327952114057,
+                            "children": []
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "op": "sin",
+                    "value": null,
+                    "children": [
+                      {
+                        "op": "const",
+                        "value": 0.6615209844581968,
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "op": "sqrt",
+                "value": null,
+                "children": [
+                  {
+                    "op": "x",
+                    "value": 0,
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "op": "const",
+            "value": 0.9399401602600981,
+            "children": []
+          }
+        ]
+      },
+      "ridge_weight": 0.5534739886045739,
+      "structural_kind": "nonlinear",
+      "operators": [
+        "add",
+        "aq",
+        "max",
+        "mul",
+        "sin",
+        "sqrt",
+        "sub"
+      ],
+      "degeneracies": [
+        "sqrt: all arguments constant",
+        "sin: all arguments constant",
+        "aq: constant denominator argument",
+        "mul: constant factor"
+      ]
+    },
+    {
+      "expression": "sub(x0,add(aq(x6,add(aq(x3,c0x1.f84128dddc2fcp-1),sub(sub(x2,x2),aq(x1,aq(x3,c-0x1.a9573ea8d62bap-1))))),max(aq(sub(sub(c0x1.40d779a98353cp-1,sub(x1,x3)),x2),aq(x6,add(add(x0,x6),x0))),sqrt(c-0x1.f1ef004b27f10p-2))))",
+      "tree": {
+        "op": "sub",
+        "value": null,
+        "children": [
+          {
+            "op": "x",
+            "value": 0,
+            "children": []
+          },
+          {
+            "op": "add",
+            "value": null,
+            "children": [
+              {
+                "op": "aq",
+                "value": null,
+                "children": [
+                  {
+                    "op": "x",
+                    "value": 6,
+                    "children": []
+                  },
+                  {
+                    "op": "add",
+                    "value": null,
+                    "children": [
+                      {
+                        "op": "aq",
+                        "value": null,
+                        "children": [
+                          {
+                            "op": "x",
+                            "value": 3,
+                            "children": []
+                          },
+                          {
+                            "op": "const",
+                            "value": 0.9848721285653421,
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "op": "sub",
+                        "value": null,
+                        "children": [
+                          {
+                            "op": "sub",
+                            "value": null,
+                            "children": [
+                              {
+                                "op": "x",
+                                "value": 2,
+                                "children": []
+                              },
+                              {
+                                "op": "x",
+                                "value": 2,
+                                "children": []
+                              }
+                            ]
+                          },
+                          {
+                            "op": "aq",
+                            "value": null,
+                            "children": [
+                              {
+                                "op": "x",
+                                "value": 1,
+                                "children": []
+                              },
+                              {
+                                "op": "aq",
+                                "value": null,
+                                "children": [
+                                  {
+                                    "op": "x",
+                                    "value": 3,
+                                    "children": []
+                                  },
+                                  {
+                                    "op": "const",
+                                    "value": -0.8307437497233743,
+                                    "children": []
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "op": "max",
+                "value": null,
+                "children": [
+                  {
+                    "op": "aq",
+                    "value": null,
+                    "children": [
+                      {
+                        "op": "sub",
+                        "value": null,
+                        "children": [
+                          {
+                            "op": "sub",
+                            "value": null,
+                            "children": [
+                              {
+                                "op": "const",
+                                "value": 0.6266439456391377,
+                                "children": []
+                              },
+                              {
+                                "op": "sub",
+                                "value": null,
+                                "children": [
+                                  {
+                                    "op": "x",
+                                    "value": 1,
+                                    "children": []
+                                  },
+                                  {
+                                    "op": "x",
+                                    "value": 3,
+                                    "children": []
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "op": "x",
+                            "value": 2,
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "op": "aq",
+                        "value": null,
+                        "children": [
+                          {
+                            "op": "x",
+                            "value": 6,
+                            "children": []
+                          },
+                          {
+                            "op": "add",
+                            "value": null,
+                            "children": [
+                              {
+                                "op": "x",
+                                "value": 0,
+                                "children": []
+                              },
+                              {
+                                "op": "add",
+                                "value": null,
+                                "children": [
+                                  {
+                                    "op": "x",
+                                    "value": 0,
+                                    "children": []
+                                  },
+                                  {
+                                    "op": "x",
+                                    "value": 6,
+                                    "children": []
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "op": "sqrt",
+                    "value": null,
+                    "children": [
+                      {
+                        "op": "const",
+                        "value": -0.48626327952114057,
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "ridge_weight": -0.25444355010198094,
+      "structural_kind": "nonlinear",
+      "operators": [
+        "add",
+        "aq",
+        "max",
+        "sqrt",
+        "sub"
+      ],
+      "degeneracies": [
+        "aq: constant denominator argument",
+        "aq: constant denominator argument",
+        "sqrt: all arguments constant"
+      ]
+    },
+    {
+      "expression": "aq(aq(x0,x1),sin(add(add(aq(x0,x1),c-0x1.60cce02250934p-1),x1)))",
+      "tree": {
+        "op": "aq",
+        "value": null,
+        "children": [
+          {
+            "op": "aq",
+            "value": null,
+            "children": [
+              {
+                "op": "x",
+                "value": 0,
+                "children": []
+              },
+              {
+                "op": "x",
+                "value": 1,
+                "children": []
+              }
+            ]
+          },
+          {
+            "op": "sin",
+            "value": null,
+            "children": [
+              {
+                "op": "add",
+                "value": null,
+                "children": [
+                  {
+                    "op": "x",
+                    "value": 1,
+                    "children": []
+                  },
+                  {
+                    "op": "add",
+                    "value": null,
+                    "children": [
+                      {
+                        "op": "const",
+                        "value": -0.6890630761993521,
+                        "children": []
+                      },
+                      {
+                        "op": "aq",
+                        "value": null,
+                        "children": [
+                          {
+                            "op": "x",
+                            "value": 0,
+                            "children": []
+                          },
+                          {
+                            "op": "x",
+                            "value": 1,
+                            "children": []
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "ridge_weight": 0.7919680227158294,
+      "structural_kind": "nonlinear",
+      "operators": [
+        "add",
+        "aq",
+        "sin"
+      ],
+      "degeneracies": []
+    },
+    {
+      "expression": "c0x1.50878809959f8p-1",
+      "tree": {
+        "op": "const",
+        "value": 0.6572840224933421,
+        "children": []
+      },
+      "ridge_weight": 3.5105896185617247e-23,
+      "structural_kind": "constant",
+      "operators": [],
+      "degeneracies": []
+    }
+  ],
+  "train_r2_linear_approx": 0.8110735720716179,
+  "test_r2_linear_approx": 0.790067131066356,
+  "r2_linear_approx": 0.790067131066356,
+  "max_abs_residual": 1.4458739702767405,
+  "effectively_linear": false,
+  "combined_r2_linear_approx": 0.7952281312346507
+}

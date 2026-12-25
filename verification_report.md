@@ -1,6 +1,85 @@
 # Pilot doğrulama raporu
 
-Kaynak ve mevcut CSV değiştirilmeden, bağımsız doğrulama betiği ile çalıştırılmıştır. Ayrıntılar ve hata izleri aşağıdaki gerçek terminal çıktısındadır. Bir negatif kontrolün tek tohumda geçmesi sızıntı yokluğunun matematiksel kanıtı değildir.
+## Güncelleme: RidgeCV ve doğrusallık
+
+`results/pilot_original_gp.csv`, güncelleme öncesindeki Git kayıtlı CSV'nin
+kopyasıdır (SHA-256: `722172f179f583f71ad3376f3e4959aea893f141edba5c69dd18852f37a7e24a`).
+Güncel `pilot_raw.csv`, aynı 60 GP satırı, 20 özgün RidgeCV satırı ve yeni
+veri setlerindeki 80 koşuyla toplam 160 satır içerir. `pytest -q tests`
+ile orijinal değerlerin birebir korunduğu ve 40 VJM-GP/cache çiftinde
+`test_r2`, `o1`, `o2` ve `total_tree_evals` eşitliği doğrulandı.
+RidgeCV test R² ortalamaları sırasıyla 0.457860, 0.689998, 0.353753 ve
+0.153806; istenen referanslarla uyumludur.
+
+`python scripts\audit_linearity.py` ile 20 VJM modeli yeniden üretilmiş,
+test R², O1, O2, τ, ağaç ve değerlendirme sayıları eski kayıtlara karşı
+kontrol edilmiştir. τ=10 olan 12 koşunun 8'inde O2<1e-12; bu 8 koşunun
+tamamında hem eğitim hem test üzerinde doğrusal yaklaşım R²≥0.9999'dur.
+Ayrıntılar: [doğrusallık raporu](results/linearity_audit.md).
+Ek olarak 20 StandardGP ve 20 VJM-GP+Cache koşusu yeniden üretilmiş ve
+deterministik sonuçları eski kayıtlarla birebir eşleşmiştir; ölçüm süreleri
+yeniden üretim eşitliği için karşılaştırılmamıştır.
+
+Yeni veri seti taraması için makaledeki aday havuzu ve gerçek dünya şartı
+arasındaki çelişki [seçim protokolünde](docs/dataset_selection_protocol.md)
+belgelenmiştir; kullanıcı kararıyla bilinen yapay setler dışlanmıştır.
+Ön-tarama 53 adaydan 23'ünü skorladı, 11'ini sentetik, 17'sini boyut ve
+2'sini yükleyici nedeniyle dışladı. Yedi aday eşikleri sağladı, ancak yalnız
+iki aile temsil edildi. Önceden kilitlenen kurala göre bu aşamada dört set
+seçilmedi. Sonuçlar: [ön-tarama](results/dataset_screening.csv).
+Kullanıcı onayıyla yükleyici genişletilmiş ve sabit sürümlü güncel PMLB'den
+[keşifsel ek tarama](docs/dataset_selection_extension.md) yapılmıştır.
+Nihai seçim `197_cpu_act`, `nikuradse_2`, `201_pol` ve
+`first_principles_supernovae_zr` olup GP sonuçlarına bakılmadan kilitlenmiştir.
+
+## Grup özetleri
+
+Havuzlanmış değerler veri seti/tohum çiftlerinin ortalama ± örnek standart
+sapmasıdır; hızlanma oranı önbelleksiz/önbellekli süredir.
+
+| Grup | n | RidgeCV test R² | StandardGP test R² | VJM-GP / Cache test R² | τ dağılımı | Hızlanma oranı |
+| --- | ---: | ---: | ---: | ---: | --- | ---: |
+| original_4 | 20 | 0.414 ± 0.199 | 0.284 ± 0.357 | 0.411 ± 0.234 | 1:8, 10:12 | 1.56 ± 0.26 |
+| nonlinear_4 | 20 | 0.410 ± 0.302 | 0.902 ± 0.109 | 0.932 ± 0.085 | 1:20 | 2.01 ± 0.35 |
+| Birleştirilmiş | 40 | 0.412 ± 0.253 | 0.593 ± 0.408 | 0.672 ± 0.316 | 1:28, 10:12 | 1.78 ± 0.38 |
+
+### VJM-GP − RidgeCV eşli Wilcoxon
+
+Tek yönlü alternatif fark > 0'dır.
+
+| Grup | Kazanım/kayıp/beraberlik | p (tek yönlü) | p (çift yönlü) |
+| --- | ---: | ---: | ---: |
+| original_4 | 8/12/0 | 0.662889 | 0.701181 |
+| nonlinear_4 | 20/0/0 | 9.53674e-07 | 1.90735e-06 |
+| Birleştirilmiş | 28/12/0 | 1.42158e-05 | 2.84317e-05 |
+
+Tohumlar bağımsız veri setleri değildir; çoklu karşılaştırma düzeltmesi
+yapılmamıştır. Özellikle doğrusal olmayan gruptaki Ridge kıyası, Ridge'e
+göre ön-tarama ve keşifsel havuz genişletme nedeniyle bu bağlamda yorumlanmalıdır.
+Veri seti düzeyindeki ve diğer karşılaştırmalar
+[pilot tablosundadır](results/pilot_table.md).
+Süpernova setindeki rastgele bölme tek olayın zamansal ölçümlerini içerir;
+gelecek zaman veya farklı olay genellemesi olarak yorumlanmamalıdır.
+
+Çalıştırılan komutlar ve temel çıktılar:
+
+| Aşama | Komut | Sonuç |
+| --- | --- | --- |
+| RidgeCV | `python -m vjm_pilot.run_pilot --ridge-input results\pilot_raw.csv --output results` | 20 RidgeCV satırı; dört ortalama referansla uyumlu. |
+| Doğrusallık | `python scripts\audit_linearity.py` ve `python scripts\audit_linearity.py --report-only` | 20 model; τ=10 olan 12 modelden 8'i O2<1e-12 ve etkin doğrusal. |
+| İlk tarama | `python scripts\screen_nonlinear_datasets.py`, ardından `--resume` | İki aile; ilk protokole göre seçim yok. |
+| Keşifsel ek tarama | `python scripts\screen_extended_datasets.py` | Dört farklı aile seçildi. |
+| Yeni koşular | `python -m vjm_pilot.run_pilot --datasets 197_cpu_act nikuradse_2 201_pol first_principles_supernovae_zr --output results\nonlinear_runs` | 80 koşu; 20 VJM/cache çifti eşit. |
+| Özgün yeniden üretim | `python scripts\verify_original_regression.py` | 40 StandardGP/cache koşusunda deterministik ölçümler eski CSV ile birebir eşleşti. |
+| Birleştirme ve regresyon | `python scripts\merge_pilot_results.py`; `python -m pytest -q tests` | 160 satır; özgün 60 GP satırı korundu ve 23 test geçti. |
+
+## Tarihsel bağımsız doğrulama
+
+Aşağıdaki tarihsel çıktıdaki SHA-256, Git kayıtlı LF satır sonları CRLF'ye
+çevrildiğinde **birebir eşleşir** (`184737dec28b66cc9f5fe2c31ed7568e6a3c69466aa2a77705dcc2d16e8b0d4c`);
+fark yalnız satır sonlarındadır.
+Bir negatif kontrolün tek tohumda geçmesi sızıntı yokluğunun matematiksel
+kanıtı değildir.
 
 | Test | Sonuç |
 | --- | --- |

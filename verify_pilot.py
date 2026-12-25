@@ -29,7 +29,9 @@ from vjm_pilot.cache import TreeEvalCache
 from vjm_pilot.config import Config, DATASETS, SEEDS
 from vjm_pilot.data import load_dataset
 from vjm_pilot.objectives import jensen_gap
+from vjm_pilot.run_pilot import group_summary_lines
 from vjm_pilot.vjm_gp import StandardGP, VJMGP
+from scripts.merge_pilot_results import verify_baseline, verify_cache, verify_complete
 import vjm_pilot.vjm_gp as gp
 
 
@@ -314,6 +316,7 @@ def paired_tests(diff):
 
 def test_statistics():
     raw = pd.read_csv(CSV)
+    raw = raw[raw.method.isin(("StandardGP", "VJM-GP", "VJM-GP+Cache"))]
     required = {"dataset", "seed", "method", "test_r2", "t_total", "cv_r2",
                 "o1", "o2", "total_tree_evals", "cache_hits", "cache_misses",
                 "unique_trees", "tau", "mu", "pop_size", "generations"}
@@ -351,15 +354,26 @@ def test_statistics():
                   f"{pg:.12g} | {pt:.12g}")
             pooled[key].extend(arr)
     for key, diff in pooled.items():
-        assert len(diff) == 20
+        assert len(diff) == len(DATASETS) * len(SEEDS)
         pg, pt = paired_tests(diff)
         arr = np.asarray(diff)
         print(f"POOLED | {key} | {len(arr)} | "
               f"{np.sum(arr > 0)}/{np.sum(arr < 0)}/{np.sum(arr == 0)} | "
               f"{pg:.12g} | {pt:.12g}")
-    print("Pooled n=20, dört farklı veri setindeki beş tohumun eşli farklarını "
-          "birleştirir; bunlar bağımsız veri setleri değildir ve genel p-değeri "
+    print(f"Pooled n={len(DATASETS) * len(SEEDS)}, {len(DATASETS)} veri setindeki "
+          "tohumların eşli farklarını birleştirir; bunlar bağımsız veri setleri değildir ve genel p-değeri "
           "veri seti düzeyinde genelleme kanıtı değildir.")
+
+
+def test_original_regression():
+    raw = pd.read_csv(CSV, float_precision="round_trip")
+    baseline = pd.read_csv(ROOT / "results" / "pilot_original_gp.csv",
+                           float_precision="round_trip")
+    verify_complete(raw, DATASETS)
+    verify_baseline(raw[raw.dataset.isin(baseline.dataset.unique())], baseline)
+    verify_cache(raw)
+    print(f"{len(baseline)} özgün GP satırı birebir korundu; "
+          f"{len(DATASETS) * len(SEEDS)} VJM/cache çifti eşleşti.")
 
 
 class Tee:
@@ -384,6 +398,7 @@ def main():
         ("4. tau=10, mu=inf O2 davranışı", test_o2),
         ("5. cProfile", test_profile),
         ("6. CSV ve Wilcoxon", test_statistics),
+        ("7. Özgün sonuç regresyonu", test_original_regression),
     ]
     with contextlib.redirect_stdout(tee):
         print(f"Python={platform.python_version()}, numpy={np.__version__}, "
@@ -403,12 +418,40 @@ def main():
         for title, status in results:
             print(f"{title}: {status}")
     summary = "\n".join(f"| {title} | {status} |" for title, status in results)
+    raw = pd.read_csv(CSV, float_precision="round_trip")
+    grouped = "\n".join(group_summary_lines(raw))
+    audit_path = ROOT / "results" / "linearity_audit.csv"
+    if audit_path.exists():
+        audit = pd.read_csv(audit_path)
+        small = audit[(audit.tau == 10) & (audit.o2 < 1e-12)]
+        audit_summary = (f"τ=10 olan {int((audit.tau == 10).sum())} koşudan "
+                         f"{len(small)} tanesinde O2<1e-12; bunların "
+                         f"{int(small.effectively_linear.sum())} tanesi etkin doğrusaldır. "
+                         "[Ayrıntılı rapor](results/linearity_audit.md).")
+    else:
+        audit_summary = "Doğrusallık denetimi çıktısı bulunamadı."
     report = ("# Pilot doğrulama raporu\n\n"
               "Kaynak ve mevcut CSV değiştirilmeden, bağımsız doğrulama betiği "
               "ile çalıştırılmıştır. Ayrıntılar ve hata izleri aşağıdaki gerçek "
               "terminal çıktısındadır. Bir negatif kontrolün tek tohumda geçmesi "
               "sızıntı yokluğunun matematiksel kanıtı değildir.\n\n"
               "| Test | Sonuç |\n| --- | --- |\n" + summary +
+              "\n\n" + grouped + "\n\n## Doğrusallık\n\n" + audit_summary +
+              "\n\n## Veri seti seçimi\n\n"
+              "İlk tarama dört aile sağlamadı; nihai seçim, kullanıcı onayıyla "
+              "yapılan [keşifsel ek taramaya](docs/dataset_selection_extension.md) "
+              "dayanır. Süpernova setinin rastgele bölmesi farklı olay veya "
+              "gelecek zaman genellemesini ölçmez.\n\n"
+              "## Komutlar\n\n"
+              "- Ridge: `python -m vjm_pilot.run_pilot --ridge-input "
+              "results\\pilot_original_gp.csv --datasets 547_no2 294_satellite_image "
+              "1028_SWD 574_house_16H --output results_ridge`\n"
+              "- Doğrusallık: `python scripts\\audit_linearity.py`\n"
+              "- Tarama: `python scripts\\screen_nonlinear_datasets.py`; "
+              "`python scripts\\screen_extended_datasets.py`\n"
+              "- Birleştirme ve regresyon: `python scripts\\merge_pilot_results.py`; "
+              "`python scripts\\verify_original_regression.py --resume`; "
+              "`python -m pytest -q tests`\n" +
               "\n\n## Terminal çıktısı\n\n```text\n" + tee.buffer.getvalue() + "```\n")
     REPORT.write_text(report, encoding="utf-8")
     print(f"\nRapor: {REPORT}")

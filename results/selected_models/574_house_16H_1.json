@@ -1,0 +1,126 @@
+{
+  "dataset": "574_house_16H",
+  "seed": 1,
+  "test_r2": 0.15611916302990314,
+  "o1": 0.6794585499349526,
+  "o2": 2.1967758798788433e-32,
+  "tau": 10,
+  "n_trees": 2,
+  "total_tree_evals": 51414,
+  "intercept": 2.4806032624229413e-16,
+  "trees": [
+    {
+      "expression": "sub(sub(sub(x9,x4),x15),add(x13,x4))",
+      "tree": {
+        "op": "sub",
+        "value": null,
+        "children": [
+          {
+            "op": "sub",
+            "value": null,
+            "children": [
+              {
+                "op": "sub",
+                "value": null,
+                "children": [
+                  {
+                    "op": "x",
+                    "value": 9,
+                    "children": []
+                  },
+                  {
+                    "op": "x",
+                    "value": 4,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "op": "x",
+                "value": 15,
+                "children": []
+              }
+            ]
+          },
+          {
+            "op": "add",
+            "value": null,
+            "children": [
+              {
+                "op": "x",
+                "value": 4,
+                "children": []
+              },
+              {
+                "op": "x",
+                "value": 13,
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      "ridge_weight": 0.11699287713898499,
+      "structural_kind": "affine",
+      "operators": [
+        "add",
+        "sub"
+      ],
+      "degeneracies": []
+    },
+    {
+      "expression": "sub(x13,add(add(x0,x9),x3))",
+      "tree": {
+        "op": "sub",
+        "value": null,
+        "children": [
+          {
+            "op": "x",
+            "value": 13,
+            "children": []
+          },
+          {
+            "op": "add",
+            "value": null,
+            "children": [
+              {
+                "op": "add",
+                "value": null,
+                "children": [
+                  {
+                    "op": "x",
+                    "value": 9,
+                    "children": []
+                  },
+                  {
+                    "op": "x",
+                    "value": 0,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "op": "x",
+                "value": 3,
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      "ridge_weight": -0.27208859911656,
+      "structural_kind": "affine",
+      "operators": [
+        "add",
+        "sub"
+      ],
+      "degeneracies": []
+    }
+  ],
+  "train_r2_linear_approx": 1.0,
+  "test_r2_linear_approx": 1.0,
+  "r2_linear_approx": 1.0,
+  "max_abs_residual": 0.0004322892054915428,
+  "effectively_linear": true,
+  "combined_r2_linear_approx": 1.0
+}

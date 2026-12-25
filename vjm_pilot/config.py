@@ -19,5 +19,9 @@ class Config:
     ridge_alpha: float = 1e-6
 
 
-DATASETS = ("547_no2", "294_satellite_image", "1028_SWD", "574_house_16H")
+ORIGINAL_4 = ("547_no2", "294_satellite_image", "1028_SWD", "574_house_16H")
+NONLINEAR_4 = ("197_cpu_act", "nikuradse_2", "201_pol",
+               "first_principles_supernovae_zr")
+DATASET_GROUPS = {"original_4": ORIGINAL_4, "nonlinear_4": NONLINEAR_4}
+DATASETS = ORIGINAL_4 + NONLINEAR_4
 SEEDS = (0, 1, 2, 3, 4)

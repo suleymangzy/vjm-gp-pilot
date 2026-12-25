@@ -1,0 +1,172 @@
+{
+  "dataset": "547_no2",
+  "seed": 2,
+  "test_r2": 0.4337563872855891,
+  "o1": 0.5085562301922744,
+  "o2": 4.636784674671642e-32,
+  "tau": 10,
+  "n_trees": 4,
+  "total_tree_evals": 61723,
+  "intercept": 2.7555422143573675e-16,
+  "trees": [
+    {
+      "expression": "aq(x0,c0x1.eec83c9f92c98p-3)",
+      "tree": {
+        "op": "aq",
+        "value": null,
+        "children": [
+          {
+            "op": "x",
+            "value": 0,
+            "children": []
+          },
+          {
+            "op": "const",
+            "value": 0.24159285890559512,
+            "children": []
+          }
+        ]
+      },
+      "ridge_weight": 0.7448487280988816,
+      "structural_kind": "affine",
+      "operators": [
+        "aq"
+      ],
+      "degeneracies": [
+        "aq: constant denominator argument"
+      ]
+    },
+    {
+      "expression": "mul(c-0x1.b4b0549041478p-2,x4)",
+      "tree": {
+        "op": "mul",
+        "value": null,
+        "children": [
+          {
+            "op": "x",
+            "value": 4,
+            "children": []
+          },
+          {
+            "op": "const",
+            "value": -0.42645389681303625,
+            "children": []
+          }
+        ]
+      },
+      "ridge_weight": -0.29575481496999134,
+      "structural_kind": "affine",
+      "operators": [
+        "mul"
+      ],
+      "degeneracies": [
+        "mul: constant factor"
+      ]
+    },
+    {
+      "expression": "aq(add(min(x2,x2),neg(x3)),log(c-0x1.55b3d3cc96570p-4))",
+      "tree": {
+        "op": "aq",
+        "value": null,
+        "children": [
+          {
+            "op": "add",
+            "value": null,
+            "children": [
+              {
+                "op": "neg",
+                "value": null,
+                "children": [
+                  {
+                    "op": "x",
+                    "value": 3,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "op": "min",
+                "value": null,
+                "children": [
+                  {
+                    "op": "x",
+                    "value": 2,
+                    "children": []
+                  },
+                  {
+                    "op": "x",
+                    "value": 2,
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "op": "log",
+            "value": null,
+            "children": [
+              {
+                "op": "const",
+                "value": -0.08342344984102623,
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      "ridge_weight": -0.6968053694773277,
+      "structural_kind": "affine",
+      "operators": [
+        "add",
+        "aq",
+        "log",
+        "min",
+        "neg"
+      ],
+      "degeneracies": [
+        "min: identical arguments",
+        "log: all arguments constant",
+        "aq: constant denominator argument"
+      ]
+    },
+    {
+      "expression": "add(neg(x6),x5)",
+      "tree": {
+        "op": "add",
+        "value": null,
+        "children": [
+          {
+            "op": "x",
+            "value": 5,
+            "children": []
+          },
+          {
+            "op": "neg",
+            "value": null,
+            "children": [
+              {
+                "op": "x",
+                "value": 6,
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      "ridge_weight": -0.13456479411980285,
+      "structural_kind": "affine",
+      "operators": [
+        "add",
+        "neg"
+      ],
+      "degeneracies": []
+    }
+  ],
+  "train_r2_linear_approx": 1.0,
+  "test_r2_linear_approx": 1.0,
+  "r2_linear_approx": 1.0,
+  "max_abs_residual": 1.509903313490213e-14,
+  "effectively_linear": true,
+  "combined_r2_linear_approx": 1.0
+}

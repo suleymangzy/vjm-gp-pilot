@@ -1,0 +1,262 @@
+{
+  "dataset": "1028_SWD",
+  "seed": 3,
+  "test_r2": 0.36569358908303606,
+  "o1": 0.486932180560236,
+  "o2": 3.7336559384377053e-32,
+  "tau": 10,
+  "n_trees": 1,
+  "total_tree_evals": 32086,
+  "intercept": -0.19483142483031388,
+  "trees": [
+    {
+      "expression": "add(add(add(add(add(abs(c-0x1.02493126c8598p-1),x2),x6),add(add(add(x2,x9),x1),x7)),add(add(sub(add(add(add(x2,x4),c-0x1.eee70d9ffc2a2p-1),add(add(x6,x7),x9)),log(c0x1.b0ef5b3d1a940p-5)),x8),x5)),add(add(x8,x9),min(c-0x1.e10df00388800p-3,c0x1.b0ef5b3d1a940p-5)))",
+      "tree": {
+        "op": "add",
+        "value": null,
+        "children": [
+          {
+            "op": "add",
+            "value": null,
+            "children": [
+              {
+                "op": "add",
+                "value": null,
+                "children": [
+                  {
+                    "op": "x",
+                    "value": 9,
+                    "children": []
+                  },
+                  {
+                    "op": "x",
+                    "value": 8,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "op": "min",
+                "value": null,
+                "children": [
+                  {
+                    "op": "const",
+                    "value": -0.23488986502439957,
+                    "children": []
+                  },
+                  {
+                    "op": "const",
+                    "value": 0.05284850902610794,
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "op": "add",
+            "value": null,
+            "children": [
+              {
+                "op": "add",
+                "value": null,
+                "children": [
+                  {
+                    "op": "add",
+                    "value": null,
+                    "children": [
+                      {
+                        "op": "x",
+                        "value": 8,
+                        "children": []
+                      },
+                      {
+                        "op": "sub",
+                        "value": null,
+                        "children": [
+                          {
+                            "op": "add",
+                            "value": null,
+                            "children": [
+                              {
+                                "op": "add",
+                                "value": null,
+                                "children": [
+                                  {
+                                    "op": "x",
+                                    "value": 9,
+                                    "children": []
+                                  },
+                                  {
+                                    "op": "add",
+                                    "value": null,
+                                    "children": [
+                                      {
+                                        "op": "x",
+                                        "value": 7,
+                                        "children": []
+                                      },
+                                      {
+                                        "op": "x",
+                                        "value": 6,
+                                        "children": []
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "op": "add",
+                                "value": null,
+                                "children": [
+                                  {
+                                    "op": "const",
+                                    "value": -0.9666065461916171,
+                                    "children": []
+                                  },
+                                  {
+                                    "op": "add",
+                                    "value": null,
+                                    "children": [
+                                      {
+                                        "op": "x",
+                                        "value": 4,
+                                        "children": []
+                                      },
+                                      {
+                                        "op": "x",
+                                        "value": 2,
+                                        "children": []
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "op": "log",
+                            "value": null,
+                            "children": [
+                              {
+                                "op": "const",
+                                "value": 0.05284850902610794,
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "op": "x",
+                    "value": 5,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "op": "add",
+                "value": null,
+                "children": [
+                  {
+                    "op": "add",
+                    "value": null,
+                    "children": [
+                      {
+                        "op": "add",
+                        "value": null,
+                        "children": [
+                          {
+                            "op": "add",
+                            "value": null,
+                            "children": [
+                              {
+                                "op": "x",
+                                "value": 2,
+                                "children": []
+                              },
+                              {
+                                "op": "x",
+                                "value": 9,
+                                "children": []
+                              }
+                            ]
+                          },
+                          {
+                            "op": "x",
+                            "value": 1,
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "op": "x",
+                        "value": 7,
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "op": "add",
+                    "value": null,
+                    "children": [
+                      {
+                        "op": "x",
+                        "value": 6,
+                        "children": []
+                      },
+                      {
+                        "op": "add",
+                        "value": null,
+                        "children": [
+                          {
+                            "op": "x",
+                            "value": 2,
+                            "children": []
+                          },
+                          {
+                            "op": "abs",
+                            "value": null,
+                            "children": [
+                              {
+                                "op": "const",
+                                "value": -0.5044646606294689,
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "ridge_weight": 0.08685132924751528,
+      "structural_kind": "affine",
+      "operators": [
+        "abs",
+        "add",
+        "log",
+        "min",
+        "sub"
+      ],
+      "degeneracies": [
+        "min: all arguments constant",
+        "log: all arguments constant",
+        "abs: all arguments constant"
+      ]
+    }
+  ],
+  "train_r2_linear_approx": 1.0,
+  "test_r2_linear_approx": 1.0,
+  "r2_linear_approx": 1.0,
+  "max_abs_residual": 5.329070518200751e-15,
+  "effectively_linear": true,
+  "combined_r2_linear_approx": 1.0
+}

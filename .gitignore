@@ -1,0 +1,11 @@
+.idea/
+.venv/
+.pytest_cache/
+__pycache__/
+*.py[cod]
+
+/results_new/
+/results_smoke/
+/results_ridge/
+/results_notebook/
+/results_notebook_smoke/

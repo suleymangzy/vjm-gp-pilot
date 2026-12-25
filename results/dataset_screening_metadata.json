@@ -1,0 +1,419 @@
+{
+  "1027_ESL": {
+    "tags": [],
+    "description": "**Author**:   \n**Source**: Unknown - Date unknown  \n**Please cite**:   \n\n1. Title: Employee Selection (Ordinal ESL)\n\n2. Source Informaion:\nDonor: Arie Ben David\nMIS, Dept. of Technology Management\nHolon Academic Inst. of Technology\n52 Golomb St.\nHolon 58102\nIsrael\nabendav@hait.ac.il\nOwner: Yoav Ganzah\nBusiness Administration School\nTel Aviv Univerity\nRamat Aviv 69978\nIsrael\n\n3. Past Usage:\n\n4. Relevant Information\nThe ESL data set contains 488 profiles of applicants for certain industrial\njobs.  Expert psychologists of a recruiting company, based upon psychometric\ntest results and interviews with the candidates, determined the values of the\ninput attributes. The output is the an overall score corresponding to the\ndegree of fitness of the candidate to this type of job.\n\n\n5. Number of Instances: 488\n\n6. Number of Attributes: 4 input, 1 output.\n\n7. Attribute Information: All input and output values are ORDINAL.\n\n8. Missing Attribute Values: None.\n\n9. Class Distribution:",
+    "synthetic": false
+  },
+  "1029_LEV": {
+    "tags": [],
+    "description": "**Author**:   \n**Source**: Unknown - Date unknown  \n**Please cite**:   \n\n1. Title: Lecturers Evaluation (Ordinal LEV)\n\n2. Source Informaion:\n   Donor: Arie Ben David\n          MIS, Dept. of Technology Management \n          Holon Academic Inst. of Technology\n          52 Golomb St.\n          Holon 58102\n          Israel\n          abendav@hait.ac.il\n   Owner: Yoav Ganzah\n          Business Administration School\n          Tel Aviv Univerity\n          Ramat Aviv 69978\n          Israel\n\n3. Past Usage:\n\n4. Relevant Information \nThe LEV data set contains examples of anonymous lecturer evaluations, \ntaken at the end of MBA courses. Before receiving the final grades, students\nwere asked to score their lecturers according to four attributes such as \noral skills and contribution to their professional/general knowledge. \nThe single output was a total evaluation of the lecturer’s performance.",
+    "synthetic": false
+  },
+  "1030_ERA": {
+    "tags": [],
+    "description": "**Author**:   \n**Source**: Unknown - Date unknown  \n**Please cite**:   \n\n1. Title: Employee Rejection\\Acceptance  (Orinal ERA)\n\n2. Source Informaion:\nDonor: Arie Ben David\nMIS, Dept. of Technology Management\nHolon Academic Inst. of Technology\n52 Golomb St.\nHolon 58102\nIsrael\nabendav@hait.ac.il\nOwner: Yoav Ganzah\nBusiness Administration School\nTel Aviv Univerity\nRamat Aviv 69978\nIsrael\n\n3. Past Usage:\n\n4. Relevant Information\nThe ERA data set was originally gathered during an academic decision-making\nexperiment aiming at determining which are the most important qualities of\ncandidates for a certain type of jobs. Unlike the ESL data set (enclosed)\nwhich was collected from expert recruiters, this data set was collected\nduring a MBA academic course.\nThe input in the data set are features of a candidates such as past\nexperience, verbal skills, etc., and the output is the subjective judgment of\na decision-maker to which degree he or she tends to accept the applicant to\nthe job or to reject him altogether (the lowest score means total tendency to\nreject an applicant and vice versa).\n\n5. Number of Instances: 1000\n\n6. Number of Attributes: 4 input, 1 output.\n\n7. Attribute Information: All input and output values are ORDINAL.\n\n8. Missing Attribute Values: None.\n\n9. Class Distribution:",
+    "synthetic": false
+  },
+  "1089_USCrime": {
+    "tags": [],
+    "description": "**Author**:   \n**Source**: Unknown - Date unknown  \n**Please cite**:   \n\nDatasets of Data And Story Library, project illustrating use of basic statistic methods, converted to arff format by Hakan Kjellerstrand.\nSource: TunedIT: http://tunedit.org/repo/DASL\n\nDASL file http://lib.stat.cmu.edu/DASL/Datafiles/USCrime.html\n\nUS Crime\n\nReference:   Vandaele, W. (1978) Participation in illegitimate activities:  Erlich revisited.  In Deterrence and incapacitation, Blumstein, A., Cohen, J. and Nagin, D., eds., Washington, D.C.:  National Academy of Sciences, 270-335.\nMethods:  A Primer, New York:  Chapman & Hall, 11.\nAlso found in:  Hand, D.J., et al. (1994) A Handbook of Small Data Sets, London:  Chapman & Hall, 101-103.\nAuthorization:   Contact author\nDescription:   These data are crime-related and demographic statistics for 47 US states in 1960.  The data were collected from the FBI's Uniform Crime Report and other government agencies to determine how the variable crime rate depends on the other variables measured in the study.\nNumber of cases:   47\nVariable Names:\n\nR:   Crime rate:  # of offenses reported to police per million population\nAge:   The number of males of age 14-24 per 1000 population\nS:   Indicator variable for Southern states (0 = No, 1 = Yes)\nEd:   Mean # of years of schooling x 10 for persons of age 25 or older\nEx0:   1960 per capita expenditure on police by state and local government\nEx1:   1959 per capita expenditure on police by state and local government\nLF:   Labor force participation rate per 1000 civilian urban males age 14-24\nM:   The number of males per 1000 females\nN:   State population size in hundred thousands\nNW:   The number of non-whites per 1000 population\nU1:   Unemployment rate of urban males per 1000 of age 14-24\nU2:   Unemployment rate of urban males per 1000 of age 35-39\nW:   Median value of transferable goods and assets or family income in tens of $\nX:   The number of families per 1000 earning below 1/2 the median income",
+    "synthetic": false
+  },
+  "1096_FacultySalaries": {
+    "tags": [],
+    "description": "**Author**:   \n**Source**: Unknown - Date unknown  \n**Please cite**:   \n\nDatasets of Data And Story Library, project illustrating use of basic statistic methods, converted to arff format by Hakan Kjellerstrand.\nSource: TunedIT: http://tunedit.org/repo/DASL\n\nDASL file http://lib.stat.cmu.edu/DASL/Datafiles/FacultySalaries.html\n\nProfessors' Pay\n\nReference:   \"Faculty Compensation and Benefits Committee.\" (1993, April).  Ohio State University\nAuthorization:   free use\nDescription:   Average salaries for professors at the top 50 universities of the Association of American Universities.  Salaries of full, associate and assistant professors at these universities are provided.  1992-1993 data from Clark University are not available; 1991-1992 salaries were substituted.\n* Note that the \"Big Ten\" has 11 schools in it (since Penn State joined the original 10 schools)\nNumber of cases:   50\nVariable Names:\n\nUniversity:   Name of the university\nCIC.institutions:   1 if in the Committee on Institutional Cooperation (the Big Ten* plus University of Chicago); 0 if the university is not in the CIC\naverage.salary:   Average salary for all professors at the university assuming that the proportions of faculty in each rank are the same as those proportions at the Ohio State University\nfull.prof.salary:   Average salary for full professors at the university in 1992\nassoc.prof.salary:   Average salary for associate professors at the university in 1992\nasst.prof.salary:   Average salary for assistant professors at the university in 1992",
+    "synthetic": false
+  },
+  "1191_BNG_pbc": {
+    "tags": [
+      "artificial",
+      "BNG",
+      "Engineering",
+      "Technology"
+    ],
+    "description": "",
+    "synthetic": true
+  },
+  "1193_BNG_lowbwt": {
+    "tags": [
+      "artificial",
+      "BNG",
+      "Demographics",
+      "Medicine"
+    ],
+    "description": "",
+    "synthetic": true
+  },
+  "1196_BNG_pharynx": {
+    "tags": [
+      "artificial",
+      "BNG",
+      "Health",
+      "Research"
+    ],
+    "description": "**Author**:   \n**Please cite**:   \n\nJuan J. Rodriguez, Ludmila I. Kuncheva, Carlos J. Alonso (2006). Rotation Forest: A new classifier ensemble method. IEEE Transactions on Pattern Analysis and Machine Intelligence. 28(10):1619-1630. URL http://doi.ieeecomputersociety.org/10.1109/TPAMI.2006.211.",
+    "synthetic": true
+  },
+  "1199_BNG_echoMonths": {
+    "tags": [
+      "artificial",
+      "BNG",
+      "Demographics",
+      "Medicine"
+    ],
+    "description": "",
+    "synthetic": true
+  },
+  "1201_BNG_breastTumor": {
+    "tags": [
+      "artificial",
+      "BNG",
+      "Health",
+      "Medicine",
+      "Oncology",
+      "Research"
+    ],
+    "description": "",
+    "synthetic": true
+  },
+  "1203_BNG_pwLinear": {
+    "tags": [
+      "artificial",
+      "BNG",
+      "Engineering",
+      "Technology"
+    ],
+    "description": "",
+    "synthetic": true
+  },
+  "1595_poker": {
+    "tags": [],
+    "description": "**Author**: UC Irvine Machine Learning Repository  \nlibSVM\",\"AAD group  \n**Source**: [original](http://www.csie.ntu.edu.tw/~cjlin/libsvmtools/datasets/multiclass.html) - Date unknown  \n**Please cite**:   \n\n#Dataset from the LIBSVM data repository.",
+    "synthetic": false
+  },
+  "192_vineyard": {
+    "tags": [],
+    "description": "**Author**:   \n**Source**: Unknown -   \n**Please cite**:   \n\nDataset from Smoothing Methods in Statistics \n (ftp stat.cmu.edu/datasets)\n\n Simonoff, J.S. (1996). Smoothing Methods in Statistics. New York: Springer-Verlag.",
+    "synthetic": false
+  },
+  "195_auto_price": {
+    "tags": [],
+    "description": "**Author**:   \n**Source**: Unknown -   \n**Please cite**:   \n\nThis data set consists of three types of entities:\n (a) the specification of an auto in terms of various characteristics;\n (b) its assigned insurance risk rating,;\n (c) its normalized losses in use as compared to other cars. \n The second rating corresponds to the degree to which the auto is more risky than its price indicates. Cars are initially\n assigned a risk factor symbol associated with its price. Then, if it is more risky (or less), this symbol is adjusted by\n moving it up (or down) the scale. Actuarians call this process \"symboling\". A value of +3 indicates that the auto is\n risky, -3 that it is probably pretty safe.The third factor is the relative average loss payment per insured vehicle year.\n This value is normalized for all autos within a particular size classification (two-door small, station wagons,\n sports/speciality, etc...), and represents the average loss per car per year.\n - Note: Several of the attributes in the database could be used as a \"class\" attribute.\n The original data (from the UCI repository) (http://www.ics.uci.edu/~mlearn/MLSummary.html) has 205 instances\n described by 26 attributes :\n - 15 continuous\n - 1 integer\n - 10 nominal\n The following provides more information on these attributes:\n \n   1. symboling:                 -3, -2, -1, 0, 1, 2, 3.\n   2. normalized-losses:        continuous from 65 to 256.\n   3. make:                     alfa-romero, audi, bmw, chevrolet, dodge, honda,\n                                isuzu, jaguar, mazda, mercedes-benz, mercury,\n                                mitsubishi, nissan, peugot, plymouth, porsche,\n                                renault, saab, subaru, toyota, volkswagen, volvo\n   4. fuel-type:                diesel, gas.\n   5. aspiration:               std, turbo.\n   6. num-of-doors:             four, two.\n   7. body-style:               hardtop, wagon, sedan, hatchback,convertible.\n   8. drive-wheels:             4wd, fwd, rwd.\n   9. engine-location:          front, rear.\n  10. wheel-base:               continuous from 86.6 120.9.\n  11. length:                   continuous from 141.1 to 208.1.\n  12. width:                    continuous from 60.3 to 72.3.\n  13. height:                   continuous from 47.8 to 59.8.\n  14. curb-weight:              continuous from 1488 to 4066.\n  15. engine-type:              dohc, dohcv, l, ohc, ohcf, ohcv, rotor.\n  16. num-of-cylinders:         eight, five, four, six, three, twelve, two.\n  17. engine-size:              continuous from 61 to 326.\n  18. fuel-system:              1bbl, 2bbl, 4bbl, idi, mfi, mpfi, spdi, spfi.\n  19. bore:                     continuous from 2.54 to 3.94.\n  20. stroke:                   continuous from 2.07 to 4.17.\n  21. compression-ratio:        continuous from 7 to 23.\n  22. horsepower:               continuous from 48 to 288.\n  23. peak-rpm:                 continuous from 4150 to 6600.\n  24. city-mpg:                 continuous from 13 to 49.\n  25. highway-mpg:              continuous from 16 to 54.\n  26. price:                    continuous from 5118 to 45400.\n \n The original data also has some missing attribute values denoted by \"?\" : \n \n    Attribute #:   Number of instances missing a value:\n    2.             41\n    6.             2\n    19.            4\n    20.            4\n    22.            2\n    23.            2\n    26.            4\n \n I've changed the original data in the following way :\n - All instances with unknowns were removed giving 159 instances.\n - The goal variable is \"price\"\n - All nominal attributes (10) were removed.\n \n Original source: UCI machine learning repository. (http://www.ics.uci.edu/~mlearn/MLSummary.html). \n Source: collection of regression datasets by Luis Torgo (ltorgo@ncc.up.pt) at\n http://www.ncc.up.pt/~ltorgo/Regression/DataSets.html\n Characteristics: 159 cases; 14 continuous variables; 1 nominal vars..",
+    "synthetic": false
+  },
+  "197_cpu_act": {
+    "tags": [
+      "Computing",
+      "Data Analysis",
+      "OpenML-Reg19"
+    ],
+    "description": "**Author**:   \n**Source**: Unknown -   \n**Please cite**:   \n\nThe Computer Activity databases are a collection of computer systems\n activity measures. The data was collected from a Sun Sparcstation\n 20/712 with 128 Mbytes of memory running in a multi-user university\n department. Users would typically be doing a large variety of tasks\n ranging from accessing the internet, editing files or running very\n cpu-bound programs.  The data was collected continuously on two\n separate occasions. On both occassions, system activity was gathered\n every 5 seconds. The final dataset is taken from both occasions with\n equal numbers of observations coming from each collection epoch.\n \n System measures used:\n 1. lread - Reads (transfers per second ) between system memory and user memory.\n 2. lwrite - writes (transfers per second) between system memory and user memory.\n 3. scall - Number of system calls of all types per second.\n 4. sread - Number of system read calls per second.\n 5. swrite - Number of system write calls per second . \n 6. fork - Number of system fork calls per second. \n 7. exec - Number of system exec calls per second. \n 8. rchar - Number of characters transferred per second by system read calls.\n 9. wchar - Number of characters transfreed per second by system write calls. \n 10. pgout - Number of page out requests per second.\n 11. ppgout - Number of pages, paged out per second. \n 12. pgfree - Number of pages per second placed on the free list. \n 13. pgscan - Number of pages checked if they can be freed per second.\n 14. atch - Number of page attaches (satisfying a page fault by reclaiming a page in memory) per second.\n 15. pgin - Number of page-in requests per second.\n 16. ppgin - Number of pages paged in per second.\n 17. pflt - Number of page faults caused by protection errors (copy-on-writes). \n 18. vflt - Number of page faults caused by address translation. \n 19. runqsz - Process run queue size.\n 20. freemem - Number of memory pages available to user processes.\n 21. freeswap - Number of disk blocks available for page swapping. \n 22. usr - Portion of time (%) that cpus run in user mode.\n 23. sys - Portion of time (%) that cpus run in system mode.\n 24. wio - Portion of time (%) that cpus are idle waiting for block IO.\n 25. idle - Portion of time (%) that cpus are otherwise idle.\n \n The two different regression tasks obtained from these databases are:\n \n CompAct \n Predict usr, the portion of time that cpus run in user mode from all attributes 1-21.\n \n CompAct(s) \n Predict usr using a restricted number (excluding the paging information (10-18)\n \n Source: collection of regression datasets by Luis Torgo (ltorgo@ncc.up.pt) at\n http://www.ncc.up.pt/~ltorgo/Regression/DataSets.html\n Original source: DELVE repository of data. \n Characteristics: 8192 cases, 22 continuous attributes",
+    "synthetic": false
+  },
+  "201_pol": {
+    "tags": [],
+    "description": "**Author**:   \n**Source**: Unknown -   \n**Please cite**:   \n\nThis is a commercial application described in Weiss & Indurkhya (1995). \n The data describes a telecommunication problem. No further information\n is available.\n \n Characteristics: (10000+5000) cases, 49 continuous attributes \n Source: collection of regression datasets by Luis Torgo (ltorgo@ncc.up.pt) at\n http://www.ncc.up.pt/~ltorgo/Regression/DataSets.html\n Original Source: The data in the original format can be obtained \n from http://www.cs.su.oz.au/~nitin",
+    "synthetic": false
+  },
+  "207_autoPrice": {
+    "tags": [],
+    "description": "**Author**:   \n**Source**: Unknown -   \n**Please cite**:   \n\n!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!\n\n All nominal attributes and instances with missing values are deleted.\n Price treated as the class attribute.\n\n As used by Kilpatrick, D. & Cameron-Jones, M. (1998). Numeric prediction\n using instance-based learning with encoding length selection. In Progress\n in Connectionist-Based Information Systems. Singapore: Springer-Verlag.\n\n !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!\n\n 1. Title: 1985 Auto Imports Database\n \n 2. Source Information:\n    -- Creator/Donor: Jeffrey C. Schlimmer (Jeffrey.Schlimmer@a.gp.cs.cmu.edu)\n    -- Date: 19 May 1987\n    -- Sources:\n      1) 1985 Model Import Car and Truck Specifications, 1985 Ward's\n         Automotive Yearbook.\n      2) Personal Auto Manuals, Insurance Services Office, 160 Water\n         Street, New York, NY 10038 \n      3) Insurance Collision Report, Insurance Institute for Highway\n         Safety, Watergate 600, Washington, DC 20037\n\n 3. Past Usage:\n    -- Kibler,~D., Aha,~D.~W., & Albert,~M. (1989).  Instance-based prediction\n       of real-valued attributes.  {it Computational Intelligence}, {it 5},\n       51--57.\n          -- Predicted price of car using all numeric and Boolean attributes\n          -- Method: an instance-based learning (IBL) algorithm derived from a\n             localized k-nearest neighbor algorithm.  Compared with a\n             linear regression prediction...so all instances\n             with missing attribute values were discarded.  This resulted with\n             a training set of 159 instances, which was also used as a test\n             set (minus the actual instance during testing).\n          -- Results: Percent Average Deviation Error of Prediction from Actual\n             -- 11.84% for the IBL algorithm\n             -- 14.12% for the resulting linear regression equation\n \n 4. Relevant Information:\n    -- Description\n       This data set consists of three types of entities: (a) the\n       specification of an auto in terms of various characteristics, (b)\n       its assigned insurance risk rating, (c) its normalized losses in use\n       as compared to other cars.  The second rating corresponds to the\n       degree to which the auto is more risky than its price indicates.\n       Cars are initially assigned a risk factor symbol associated with its\n       price.   Then, if it is more risky (or less), this symbol is\n       adjusted by moving it up (or down) the scale.  Actuarians call this\n       process \"symboling\".  A value of +3 indicates that the auto is\n       risky, -3 that it is probably pretty safe.\n \n       The third factor is the relative average loss payment per insured\n       vehicle year.  This value is normalized for all autos within a\n       particular size classification (two-door small, station wagons,\n       sports/speciality, etc...), and represents the average loss per car\n       per year.\n \n    -- Note: Several of the attributes in the database could be used as a\n             \"class\" attribute.\n \n 5. Number of Instances: 205\n \n 6. Number of Attributes: 26 total\n    -- 15 continuous\n    -- 1 integer\n    -- 10 nominal\n \n 7. Attribute Information:     \n      Attribute:                Attribute Range:\n      ------------------        -----------------------------------------------\n   1. symboling:                -3, -2, -1, 0, 1, 2, 3.\n   2. normalized-losses:        continuous from 65 to 256.\n   3. make:                     alfa-romero, audi, bmw, chevrolet, dodge, honda,\n                                isuzu, jaguar, mazda, mercedes-benz, mercury,\n                                mitsubishi, nissan, peugot, plymouth, porsche,\n                                renault, saab, subaru, toyota, volkswagen, volvo\n   4. fuel-type:                diesel, gas.\n   5. aspiration:               std, turbo.\n   6. num-of-doors:             four, two.\n   7. body-style:               hardtop, wagon, sedan, hatchback, convertible.\n   8. drive-wheels:             4wd, fwd, rwd.\n   9. engine-location:          front, rear.\n  10. wheel-base:               continuous from 86.6 120.9.\n  11. length:                   continuous from 141.1 to 208.1.\n  12. width:                    continuous from 60.3 to 72.3.\n  13. height:                   continuous from 47.8 to 59.8.\n  14. curb-weight:              continuous from 1488 to 4066.\n  15. engine-type:              dohc, dohcv, l, ohc, ohcf, ohcv, rotor.\n  16. num-of-cylinders:         eight, five, four, six, three, twelve, two.\n  17. engine-size:              continuous from 61 to 326.\n  18. fuel-system:              1bbl, 2bbl, 4bbl, idi, mfi, mpfi, spdi, spfi.\n  19. bore:                     continuous from 2.54 to 3.94.\n  20. stroke:                   continuous from 2.07 to 4.17.\n  21. compression-ratio:        continuous from 7 to 23.\n  22. horsepower:               continuous from 48 to 288.\n  23. peak-rpm:                 continuous from 4150 to 6600.\n  24. city-mpg:                 continuous from 13 to 49.\n  25. highway-mpg:              continuous from 16 to 54.\n  26. price:                    continuous from 5118 to 45400.\n \n 8. Missing Attribute Values: (denoted by \"?\")\n    Attribute #:   Number of instances missing a value:\n    2.             41\n    6.             2\n    19.            4\n    20.            4\n    22.            2\n    23.            2\n    26.            4%",
+    "synthetic": false
+  },
+  "210_cloud": {
+    "tags": [
+      "Economics",
+      "Environment",
+      "study_50"
+    ],
+    "description": "**Author**:   \n**Source**: Unknown -   \n**Please cite**:   \n\nData from StatLib (ftp stat.cmu.edu/datasets)\n\n These data are those collected in a cloud-seeding experiment in Tasmania\n between mid-1964 and January 1971.   Their analysis, using regression\n techniques and permutation tests, is discussed in:\n \n       Miller, A.J., Shaw, D.E., Veitch, L.G. & Smith, E.J. (1979).\n       `Analyzing the results of a cloud-seeding experiment in Tasmania',\n       Communications in Statistics - Theory & Methods, vol.A8(10),\n       1017-1047.\n \n The rainfalls are period rainfalls in inches.   TE and TW are the east and\n west target areas respectively, while NC, SC and NWC are the corresponding\n rainfalls in the north, south and north-west control areas respectively.\n S = seeded, U = unseeded.\n\n Rain in eastern target region is being treated\n as the class attribute. (Attribute for rain\n in the western target region has been deleted.)",
+    "synthetic": false
+  },
+  "215_2dplanes": {
+    "tags": [
+      "Data Science",
+      "OpenML-Reg19",
+      "study_130",
+      "synthetic"
+    ],
+    "description": "**Author**:   \n**Source**: Unknown -   \n**Please cite**:   \n\nThis is an artificial data set described in Breiman et al. (1984,p.238) \n (with variance 1 instead of 2).  \n \n Generate the values of the 10 attributes independently\n using the following probabilities:\n\n P(X_1 = -1) = P(X_1 = 1) = 1/2\n P(X_m = -1) = P(X_m = 0) = P(X_m = 1) = 1/3, m=2,...,10\n\n Obtain the value of the target variable Y using the rule:\n\n if X_1 = 1 set Y = 3 + 3X_2 + 2X_3 + X_4 + sigma(0,1)\n if X_1 = -1 set Y = -3 + 3X_5 + 2X_6 + X_7 + sigma(0,1)\n\n Characteristics: 40768 cases, 11 continuous attributes\n Source: collection of regression datasets by Luis Torgo (ltorgo@ncc.up.pt) at\n http://www.ncc.up.pt/~ltorgo/Regression/DataSets.html\n Original source: Breiman et al. (1984, p.238).",
+    "synthetic": true
+  },
+  "218_house_8L": {
+    "tags": [],
+    "description": "**Author**:   \n**Source**: Unknown -   \n**Please cite**:   \n\nThis database was designed on the basis of data provided by US Census\n Bureau [http://www.census.gov] (under Lookup Access\n [http://www.census.gov/cdrom/lookup]: Summary Tape File 1). The data\n were collected as part of the 1990 US census. These are mostly counts\n cumulated at different survey levels. For the purpose of this data set\n a level State-Place was used. Data from all states was obtained. Most\n of the counts were changed into appropriate proportions.  There are 4\n different data sets obtained from this database: House(8H) House(8L)\n House(16H) House(16L) These are all concerned with predicting the\n median price of the house in the region based on demographic\n composition and a state of housing market in the region. A number in\n the name signifies the number of attributes of the data set. A\n following letter denotes a very rough approximation to the difficulty\n of the task. For Low task difficulty, more correlated attributes were\n chosen as signified by univariate smooth fit of that input on the\n target. Tasks with High difficulty have had their attributes chosen to\n make the modelling more difficult due to higher variance or lower\n correlation of the inputs to the target.\n \n Original source: DELVE repository of data. \n Source: collection of regression datasets by Luis Torgo (ltorgo@ncc.up.pt) at\n http://www.ncc.up.pt/~ltorgo/Regression/DataSets.html\n Characteristics: 22784 cases, 9 continuous attributes.",
+    "synthetic": false
+  },
+  "225_puma8NH": {
+    "tags": [],
+    "description": "**Author**:   \n**Source**: Unknown -   \n**Please cite**:   \n\nThis is a family of datasets synthetically generated from a realistic\n simulation of the dynamics of a Unimation Puma 560 robot arm. There\n are eight datastets in this family . In this repository we only have\n two of them. They are all variations on the same model; a realistic\n simulation of the dynamics of a Puma 560 robot arm. The task in these\n datasets is to predict the angular accelaration of one of the robot\n arm's links. The inputs include angular positions, velocities and\n torques of the robot arm. The family has been specifically generated\n for the delve environment and so the individual datasets span the\n corners of a cube whose dimensions represent:\n \n Number of inputs 8. \n degree of non-linearity (fairly linear or non-linear) \n amount of noise in the output (moderate or high). \n \n Source: collection of regression datasets by Luis Torgo (ltorgo@ncc.up.pt) at\n http://www.ncc.up.pt/~ltorgo/Regression/DataSets.html\n Original Source: DELVE repository of data. \n Characteristics: 8192 (4500+3692) cases, 9 continuous variables.",
+    "synthetic": true
+  },
+  "227_cpu_small": {
+    "tags": [
+      "Computing",
+      "Data Analysis",
+      "study_130"
+    ],
+    "description": "**Author**:   \n**Source**: Unknown -   \n**Please cite**:   \n\nThe Computer Activity databases are a collection of computer systems\n activity measures. The data was collected from a Sun Sparcstation\n 20/712 with 128 Mbytes of memory running in a multi-user university\n department. Users would typically be doing a large variety of tasks\n ranging from accessing the internet, editing files or running very\n cpu-bound programs.  The data was collected continuously on two\n separate occasions. On both occassions, system activity was gathered\n every 5 seconds. The final dataset is taken from both occasions with\n equal numbers of observations coming from each collection epoch.\n \n System measures used:\n 1. lread - Reads (transfers per second ) between system memory and user memory.\n 2. lwrite - writes (transfers per second) between system memory and user memory.\n 3. scall - Number of system calls of all types per second.\n 4. sread - Number of system read calls per second.\n 5. swrite - Number of system write calls per second . \n 6. fork - Number of system fork calls per second. \n 7. exec - Number of system exec calls per second. \n 8. rchar - Number of characters transferred per second by system read calls.\n 9. wchar - Number of characters transfreed per second by system write calls. \n 10. pgout - Number of page out requests per second.\n 11. ppgout - Number of pages, paged out per second. \n 12. pgfree - Number of pages per second placed on the free list. \n 13. pgscan - Number of pages checked if they can be freed per second.\n 14. atch - Number of page attaches (satisfying a page fault by reclaiming a page in memory) per second.\n 15. pgin - Number of page-in requests per second.\n 16. ppgin - Number of pages paged in per second.\n 17. pflt - Number of page faults caused by protection errors (copy-on-writes). \n 18. vflt - Number of page faults caused by address translation. \n 19. runqsz - Process run queue size.\n 20. freemem - Number of memory pages available to user processes.\n 21. freeswap - Number of disk blocks available for page swapping. \n 22. usr - Portion of time (%) that cpus run in user mode.\n 23. sys - Portion of time (%) that cpus run in system mode.\n 24. wio - Portion of time (%) that cpus are idle waiting for block IO.\n 25. idle - Portion of time (%) that cpus are otherwise idle.\n \n The two different regression tasks obtained from these databases are:\n \n CompAct \n Predict usr, the portion of time that cpus run in user mode from all attributes 1-21.\n \n CompAct(s) \n Predict usr using a restricted number (excluding the paging information (10-18)\n \n Original source: DELVE repository of data. \n Source: collection of regression datasets by Luis Torgo (ltorgo@ncc.up.pt) at\n http://www.ncc.up.pt/~ltorgo/Regression/DataSets.html\n Characteristics: 8192 cases, 13 continuous attributes",
+    "synthetic": false
+  },
+  "228_elusage": {
+    "tags": [],
+    "description": "**Author**:   \n**Source**: Unknown -   \n**Please cite**:   \n\nDataset from Smoothing Methods in Statistics \n (ftp stat.cmu.edu/datasets)\n\n Simonoff, J.S. (1996). Smoothing Methods in Statistics. New York: Springer-Verlag.\n\n\n Electicity usage is being treated as the\n class attribute.",
+    "synthetic": false
+  },
+  "229_pwLinear": {
+    "tags": [
+      "Data Science",
+      "OpenML-Reg19",
+      "synthetic"
+    ],
+    "description": "**Author**:   \n**Source**: Unknown -   \n**Please cite**:   \n\nAs used by Kilpatrick, D. & Cameron-Jones, M. (1998). Numeric prediction\n using instance-based learning with encoding length selection. In Progress\n in Connectionist-Based Information Systems. Singapore: Springer-Verlag.",
+    "synthetic": true
+  },
+  "230_machine_cpu": {
+    "tags": [
+      "Computing",
+      "Data Analysis",
+      "OpenML-Reg19"
+    ],
+    "description": "**Author**:   \n**Source**: Unknown -   \n**Please cite**:   \n\nThe problem concerns Relative CPU Performance Data. More information can be obtained in the UCI Machine\n Learning repository (http://www.ics.uci.edu/~mlearn/MLSummary.html).\n The used attributes are :\n MYCT: machine cycle time in nanoseconds (integer)\n MMIN: minimum main memory in kilobytes (integer)\n MMAX: maximum main memory in kilobytes (integer)\n CACH: cache memory in kilobytes (integer)\n CHMIN: minimum channels in units (integer)\n CHMAX: maximum channels in units (integer)\n PRP: published relative performance (integer) (target variable)\n \n Original source: UCI machine learning repository. \n Source: collection of regression datasets by Luis Torgo (ltorgo@ncc.up.pt) at\n http://www.ncc.up.pt/~ltorgo/Regression/DataSets.html\n Characteristics: 209 cases; 6 continuous variables",
+    "synthetic": false
+  },
+  "344_mv": {
+    "tags": [
+      "Data Science",
+      "OpenML-Reg19",
+      "study_130",
+      "synthetic"
+    ],
+    "description": "**Author**: Luis Torgo  \n**Source**: [original](http://www.dcc.fc.up.pt/~ltorgo/Regression/DataSets.html) -   \n**Please cite**:   \n\nThis is an artificial data set with dependencies between the attribute values. The cases are generated using the following method:\n\nX1 : uniformly distributed over [-5,5]\nX2 : uniformly distributed over [-15,-10]\nX3 : IF (X1 > 0) THEN X3 = green\n ELSE X3 = red with probability 0.4 and X4=brown with prob. 0.6\nX4 : IF (X3=green) THEN X4=X1+2X2\n ELSE X4=X1/2 with prob. 0.3, and X4=X2/2 with prob. 0.7\nX5 : uniformly distributed over [-1,1]\nX6 : X6=X4*[epsilon], where [epsilon] is uniformly distribute over [0,5]\nX7 : X7=yes with prob. 0.3 and X7=no with prob. 0.7\nX8 : IF (X5 < 0.5) THEN X8 = normal ELSE X8 = large\nX9 : uniformly distributed over [100,500]\nX10 : uniformly distributed integer over the interval [1000,1200]\n \nObtain the value of the target variable Y using the rules:\nIF (X2 > 2 ) THEN Y = 35 - 0.5 X4\n ELSE IF (-2 <= X4 <= 2) THEN Y = 10 - 2 X1\n ELSE IF (X7 = yes) THEN Y = 3 -X1/X4\n ELSE IF (X8 = normal) THEN Y = X6 + X1\n ELSE Y = X1/2\n\nSource: collection of regression datasets by Luis Torgo (ltorgo@ncc.up.pt) at http://www.dcc.fc.up.pt/~ltorgo/Regression/DataSets.html",
+    "synthetic": true
+  },
+  "4544_GeographicalOriginalofMusic": {
+    "tags": [
+      "Data Science",
+      "Media",
+      "Music",
+      "OpenML-Reg19"
+    ],
+    "description": "**Author**: Fang Zhou (fang.zhou '@' nottingham.edu.cn)  The University of Nottinghan\",\"Ningbo\",\"China  \n**Source**: UCI  \n**Please cite**: Fang Zhou, Claire Q and Ross. D. King \nPredicting the Geographical Origin of Music, ICDM, 2014  \n\nAbstract: Instances in this dataset contain audio features extracted from 1059 wave files. The task associated with the data is to predict the geographical origin of music.\nSource:\n\nCreators: \nFang Zhou (fang.zhou '@' nottingham.edu.cn) \nThe University of Nottinghan, Ningbo, China \n\nDonors of the Dataset: \nFang Zhou (fang.zhou '@' nottingham.edu.cn) \nClaire Q (eskoala '@' gmail.com) \nRoss D. King (ross.king '@' manchester.ac.uk)\n\n\nData Set Information:\n\nThe dataset was built from a personal collection of 1059 tracks covering 33 countries/area. The music used is traditional, ethnic or `world' only, as classified by the publishers of the product on which it appears. Any Western music is not included because its influence is global - what we seek are the aspects of music that most influence location. Thus, being able to specify a location with strong influence on the music is central. \n\nThe geographical location of origin was manually collected the information from the CD sleeve notes, and when this information was inadequate we searched other information sources. The location data is limited in precision to the country of origin. \n\nThe country of origin was determined by the artist's or artists' main country/area of residence. Any track that had ambiguous origin is not included. We have taken the position of each country's capital city (or the province of the area) by latitude and longitude as the absolute point of origin. \n\nThe program MARSYAS[1] was used to extract audio features from the wave files. We used the default MARSYAS settings in single vector format (68 features) to estimate the performance with basic timbal information covering the entire length of each track. No feature weighting or pre-filtering was applied. All features were transformed to have a mean of 0, and a standard deviation of 1. We also investigated the utility of adding chromatic attributes. These describe the notes of the scale being used. This is especially important as a distinguishing feature in geographical ethnomusicology. The chromatic features provided by MARSYAS are 12 per octave - Western tuning, but it may be possible to tell something from how similar to or different from Western tuning the music is. \n\n[1] G. Tzanetakis and P. Cook, &acirc;&euro;&oelig;MARSYAS: a framework for audio analysis,&acirc;&euro; Organised Sound, vol. 4, pp. 169&acirc;&euro;&ldquo;175, 2000. \n\n\nAttribute Information:\n\nThe dataset is present in two files, where each file corresponds to a different feature sets. \n\nBoth files contain the audio features of 1059 tracks. \n\nIn the 'default_features_1059_tracks.txt' file, the first 68 columns are audio features of the track, and the last two columns are the origin of the music, represented by latitude and longitude. \n\nIn the 'default_plus_chromatic_features_1059_tracks.txt' file, the first 116 columns are audio features of the track, and the last two columns are the origin of the music.\n\n\nRelevant Papers:\n\nThe description of music collection and audio features can be found in: \n\nFang Zhou, Claire Q and Ross. D. King \nPredicting the Geographical Origin of Music, ICDM, 2014\n\n\n\nCitation Request:\n\nThe following citation is requested if you use the dataset: \n\nFang Zhou, Claire Q and Ross. D. King \nPredicting the Geographical Origin of Music, ICDM, 2014",
+    "synthetic": false
+  },
+  "485_analcatdata_vehicle": {
+    "tags": [],
+    "description": "**Author**:   \n**Source**: Unknown - Date unknown  \n**Please cite**:   \n\nanalcatdata    A collection of data sets used in the book \"Analyzing Categorical Data,\"\nby Jeffrey S. Simonoff, Springer-Verlag, New York, 2003. The submission\nconsists of a zip file containing two versions of each of 84 data sets,\nplus this README file. Each data set is given in comma-delimited ASCII\n(.csv) form, and Microsoft Excel (.xls) form.\n\nNOTICE: These data sets may be used freely for scientific, educational and/or\nnoncommercial purposes, provided suitable acknowledgment is given (by citing\nthe above-named reference).\n\nFurther details concerning the book, including information on statistical software\n(including sample S-PLUS/R and SAS code), are available at the web site\n\nhttp://www.stern.nyu.edu/~jsimonof/AnalCatData\n\n\nInformation about the dataset\nCLASSTYPE: numeric\nCLASSINDEX: last\n\n\nNote: Quotes, Single-Quotes and Backslashes were removed, Blanks replaced\nwith Underscores",
+    "synthetic": false
+  },
+  "503_wind": {
+    "tags": [
+      "Meteorology",
+      "OpenML-Reg19",
+      "Statistics",
+      "study_130"
+    ],
+    "description": "**Author**:   \n**Source**: Unknown - Date unknown  \n**Please cite**:   \n\nwind   daily average wind speeds for 1961-1978 at 12 synoptic meteorological\nstations in the Republic of Ireland (Haslett and raftery 1989).\n\nThese data were analyzed in detail in the following article:\nHaslett, J. and Raftery, A. E. (1989). Space-time Modelling with\nLong-memory Dependence: Assessing Ireland's Wind Power Resource\n(with Discussion). Applied Statistics 38, 1-50.\n\nEach line corresponds to one day of data in the following format:\nyear, month, day, average wind speed at each of the stations in the order given\nin Fig.4 of Haslett and Raftery :\nRPT, VAL, ROS, KIL, SHA, BIR, DUB, CLA, MUL, CLO, BEL, MAL\n\nFortan format : ( i2, 2i3, 12f6.2)\n\nThe data are in knots, not in m/s.\n\nPermission granted for unlimited distribution.\n\nPlease report all anomalies to fraley@stat.washington.edu\n\nBe aware that the dataset is 532494 bytes long (thats over half a\nMegabyte).  Please be sure you want the data before you request it.\n\n\nInformation about the dataset\nCLASSTYPE: numeric\nCLASSINDEX: none specific",
+    "synthetic": false
+  },
+  "505_tecator": {
+    "tags": [
+      "Biostatistics",
+      "Health",
+      "Nutrition",
+      "OpenML-Reg19",
+      "Statistics",
+      "study_130"
+    ],
+    "description": "**Author**:   \n**Source**: Unknown - Date unknown  \n**Please cite**:   \n\nThis is the Tecator data set: The task is to predict the fat content of a\nmeat sample on the basis of its near infrared absorbance spectrum.\n1. Statement of permission from Tecator (the original data source)\n\nThese data are recorded on a Tecator Infratec Food and Feed Analyzer\nworking in the wavelength range 850 - 1050 nm by the Near Infrared\nTransmission (NIT) principle. Each sample contains finely chopped pure\nmeat with different moisture, fat and protein contents.\n\nIf results from these data are used in a publication we want you to\nmention the instrument and company name (Tecator) in the publication.\nIn addition, please send a preprint of your article to\n\nKarin Thente, Tecator AB,\nBox 70, S-263 21 Hoganas, Sweden\n\nThe data are available in the public domain with no responsability from\nthe original data source. The data can be redistributed as long as this\npermission note is attached.\nFor more information about the instrument - call Perstorp Analytical's\nrepresentative in your area.\n\n\n2. Description of the data file\n\nFor each meat sample the data consists of a 100 channel spectrum of\nabsorbances and the contents of moisture (water), fat and protein.\nThe absorbance is -log10 of the transmittance\nmeasured by the spectrometer. The three contents, measured in percent,\nare determined by analytic chemistry.\n\nThere are 240 samples which are divided into 5 data sets for the purpose\nof model validation and extrapolation studies. The data sets, further\ndescribed in reference 1, are:\n\nData set  Use               Samples\nC         Traning               129\nM         Monitoring             43\nT         Testing                43\nE1        Extrapolation, Fat      8\nE2        Extrapolation, Protein 17\n\nThe data for all 240 samples appear at the end of this file - 25 lines\nper sample. The data sets appear in the order of the table above.\nThe spectra are preprocessed using a principal component analysis on the\ndata set C, and the first 22 principal components (scaled to unit\nvariance) are included for each sample.\nThus if you want to use the data for a standard (interpolation) test\nof your algorithm, use sample 1-172 for training and sample 173-215\nfor testing (and ignore the last 25 samples), and use the first 13 or so\nprincipal components to predict the fat content.\n\nEach line contains the 100 absorbances followed by the 22 principal\ncomponents and finally the contents of moisture, fat and protein.\n\nPreceeding the data lines, the following lines appear:\n\nreal_in=122\nreal_out=3\ntraining_examples=172\ntest_examples=43\nextrapolation_examples=25\n\n\n3. More details on how to use the data\n\nThe data are made available as a benchmark for regression models. In order\nto compare models, it is practical to use the data set as follows:\n\nC and M combined are used to tune (estimate, train) the model. (Some\napproaches set aside some training data to control overfitting. These data\nshould be a subset of C+M. In (1) the subset M was used for this purpose.)\n\nT is used to test the model once it has been tuned.\nIf each model has an element of randomness (as is the case\nfor neural networks) the most reliable measure of performance of a single\nmodel is obtained by selecting a handful of models on the basis of C+M and\nquoting the average of the performances on T.\nIn the presence of randomness it is bad practice to train a lot of models\non C+M and then select the best of these on the basis of T.\n\nC, M and T are drawn from the same pool of data, so T is used to test the\nability of the models to interpolate. The data sets E1 and E2 contain\nmore fat and protein respectively and are intended to be used to test the\nability of the models to extrapolate.\n\n\n4. Performance of neural network models\n\nThe performance is measured as Standard Error of Prediction (SEP) which\nis the root mean square of the difference between the true and the predicted\ncontent.\n\nFor the prediction of fat on the data set T the following results were obtained\n\nReference SEP   method (see the papers for details)\n(1)       0.65  10-6-1 network, early stopping\n(2)       0.52  10-3-1 network, Bayesian\n(3)       0.36  13-X-1 network, Bayesian, Automatic Relevance Determination\n\nA linear model with 10 inputs yields SEP=2.78.\n\n5. References\n\n(1) C.Borggaard and H.H.Thodberg,\n\"Optimal Minimal Neural Interpretation of Spectra\",\nAnalytical Chemistry 64 (1992), p 545-551.\n(2) H.H.Thodberg, \"Ace of Bayes: Application of Neural Networks with Pruning\"\nManuscript 1132, Danish Meat Research Institute (1993),\navailable by anonymous ftp in the file:\npub/neuroprose/thodberg.ace-of-bayes.ps.Z on the Internet node\narchive.cis.ohio-state.edu (128.146.8.52).\n\n(3) Revised and extended version of (2), in preparation, to be\nsubmitted to IEEE Trans. Neural Networks (1995)\navailable by anonymous ftp in the file:\npub/neuroprose/thodberg.bayesARD.ps.Z on the Internet node\narchive.cis.ohio-state.edu (128.146.8.52).\n\nHans Henrik Thodberg                Email: thodberg@nn.dmri.dk\nDanish Meat Research Institute      Phone: (+45) 42 36 12 00\nMaglegaardsvej 2, Postboks 57       Fax:   (+45) 42 36 48 36\nDK-4000 Roskilde, Denmark\n\nreal_in=122\nreal_out=3\ntraining_examples=172\ntest_examples=43\nextrapolation_examples=25\n\n\nNote: all 240 samples are included in the same order as mentioned above\n\n\nInformation about the dataset\nCLASSTYPE: numeric\nCLASSINDEX: none specific",
+    "synthetic": false
+  },
+  "519_vinnie": {
+    "tags": [],
+    "description": "**Author**:   \n**Source**: Unknown - Date unknown  \n**Please cite**:   \n\nFollowing are data on the shooting of Vinnie Johnson of the Detroit\nPistons during the 1985-1986 through 1988-1989 seasons. Source was the\nNew York Times.\nThe data are analyzed in the Carnegie Mellon Ph.D. Thesis of\nKate Hsiao and some results are cited in Example 2 of Kass, R.E. and\nRaftery, A.E. (1995), Bayes Factors, J. Amer. Statist. Assoc.,\nThe first column is the year, with 85 indicating 1985-1986, etc..\nThe second column is Field Goals, the third column is Field Goal\nAttempts.\nA more complete version of the data, including free throws, is\nappended together with additional information.\n\n\nInformation about the dataset\nCLASSTYPE: numeric\nCLASSINDEX: none specific",
+    "synthetic": false
+  },
+  "522_pm10": {
+    "tags": [],
+    "description": "**Author**:   \n**Source**: Unknown - Date unknown  \n**Please cite**:   \n\nThe data are a subsample of 500 observations from a data set\nthat originate in a study where air pollution at a road is\nrelated to traffic volume and meteorological variables,\ncollected by the Norwegian Public Roads Administration. The\nresponse variable (column 1) consist of hourly values of the\nlogarithm of the concentration of PM10 (particles), measured at\nAlnabru in Oslo, Norway, between October 2001 and August 2003.\nThe predictor variables (columns 2 to 8) are the logarithm of\nthe number of cars per hour, temperature $2$ meter above ground\n(degree C), wind speed (meters/second), the temperature\ndifference between $25$ and $2$ meters above ground (degree C),\nwind direction (degrees between 0 and 360), hour of day and day\nnumber from October 1. 2001. Submitted by Magne Aldrin\n(magne.aldrin@nr.no). [28/Jul/04] (19kbytes)\n\nNote: description of data is from this website\nhttp://lib.stat.cmu.edu/datasets/\n\n\nInformation about the dataset\nCLASSTYPE: numeric\nCLASSINDEX: none specific",
+    "synthetic": false
+  },
+  "523_analcatdata_neavote": {
+    "tags": [],
+    "description": "**Author**:   \n**Source**: Unknown - Date unknown  \n**Please cite**:   \n\nanalcatdata    A collection of data sets used in the book \"Analyzing Categorical Data,\"\nby Jeffrey S. Simonoff, Springer-Verlag, New York, 2003. The submission\nconsists of a zip file containing two versions of each of 84 data sets,\nplus this README file. Each data set is given in comma-delimited ASCII\n(.csv) form, and Microsoft Excel (.xls) form.\n\nNOTICE: These data sets may be used freely for scientific, educational and/or\nnoncommercial purposes, provided suitable acknowledgment is given (by citing\nthe above-named reference).\n\nFurther details concerning the book, including information on statistical software\n(including sample S-PLUS/R and SAS code), are available at the web site\n\nhttp://www.stern.nyu.edu/~jsimonof/AnalCatData\n\n\nInformation about the dataset\nCLASSTYPE: numeric\nCLASSINDEX: 3\n\n\nNote: Quotes, Single-Quotes and Backslashes were removed, Blanks replaced\nwith Underscores",
+    "synthetic": false
+  },
+  "527_analcatdata_election2000": {
+    "tags": [],
+    "description": "**Author**:   \n**Source**: Unknown - Date unknown  \n**Please cite**:   \n\nanalcatdata    A collection of data sets used in the book \"Analyzing Categorical Data,\"\nby Jeffrey S. Simonoff, Springer-Verlag, New York, 2003. The submission\nconsists of a zip file containing two versions of each of 84 data sets,\nplus this README file. Each data set is given in comma-delimited ASCII\n(.csv) form, and Microsoft Excel (.xls) form.\n\nNOTICE: These data sets may be used freely for scientific, educational and/or\nnoncommercial purposes, provided suitable acknowledgment is given (by citing\nthe above-named reference).\n\nFurther details concerning the book, including information on statistical software\n(including sample S-PLUS/R and SAS code), are available at the web site\n\nhttp://www.stern.nyu.edu/~jsimonof/AnalCatData\n\n\nInformation about the dataset\nCLASSTYPE: numeric\nCLASSINDEX: none specific\n\n\nNote: Quotes, Single-Quotes and Backslashes were removed, Blanks replaced\nwith Underscores",
+    "synthetic": false
+  },
+  "529_pollen": {
+    "tags": [
+      "Environment",
+      "https://www.openml.org/s/130",
+      "Statistics"
+    ],
+    "description": "**Author**:   \n**Source**: Unknown - Date unknown  \n**Please cite**:   \n\nThis dataset is synthetic.  It was generated by David Coleman\nat RCA Laboratories in Princeton, N.J.  For convenience, we will\nrefer to it as the POLLEN DATA.  The first three variables are the\nlengths of geometric features observed sampled pollen grains - in the\nx, y, and z dimensions: a \"ridge\" along x, a \"nub\" in the y\ndirection, and a \"crack\" in along the z dimension.  The fourth\nvariable is pollen grain weight, and the fifth is density.\n\nThere are 3848 observations, in random order (for people whose\nsoftware packages cannot handle this much data, it is recommended\nthat the data be sampled).  The dataset is broken up into eight\npieces, POLLEN1.DAT - POLLEN8.DAT, each with 481 observations.\nWe will call the variables:\n\n1. RIDGE\n2. NUB\n3. CRACK\n4. WEIGHT\n5. DENSITY\n\n6. OBSERVATION NUMBER (for convenience)\n\nThe data analyst is advised that there is more than one \"feature\" to\nthese data.  Each feature can be observed through various graphical\ntechniques, but analytic methods, as well, can help \"crack\" the\ndataset.\n\nAdditional Info:\n\nI no longer have the description handed out during the JSM, but can\ntell you how I generated the data, in minitab.\n\n1. Part A was generated: 5000 (I think) 5-variable, uncorrelated, i.i.d.\nGaussian observations.\n\n2. To get part B, I duplicated part A, then reversed the sign on the\nobservations for 3 of the 5 variables.\n\n3. Part B was appended to Part A.\n\n4. The order of the observations was randomized.\n\n5. While waiting for my tardy car-pool companion, I took a piece of\ngraph paper, and figured out a dot-matrix representation of the word,\n\"EUREKA.\"  I then added these observations to the \"center\" of the\ndatatset.\n\n6. The data were scaled, by variable (something like 1,3,5,7,11).\n\n7. The data were rotated, then translated.\n\n8. A few points in space within the datacloud were chosen as ellipsoid\ncenters, then for each center, all observations within a (scaled and\nrotated) radius were identified, and eliminated - to form ellipsoidal\nvoids.\n\n9. The variables were given entirely ficticious names.\n\nFYI, only the folks at Bell Labs, Murray Hill, found everything,\nincluding the voids.\n\nHope this is helpful!\n\nReferences:\n\nBecker, R.A., Denby, L., McGill, R., and Wilks,\nA. (1986). Datacryptanalysis: A Case Study.\nProceedings of the Section on Statistical Graphics, 92-97.\n\nSlomka, M. (1986). The Analysis of a Synthetic Data Set.\nProceedings of the Section on Statistical Graphics, 113-116.\n\n\n\nInformation about the dataset\nCLASSTYPE: numeric\nCLASSINDEX: none specific",
+    "synthetic": true
+  },
+  "537_houses": {
+    "tags": [
+      "Data Science",
+      "Economics",
+      "OpenML-Reg19",
+      "study_130"
+    ],
+    "description": "**Author**:  Kelley Pace\n\n**Source**: http://lib.stat.cmu.edu/datasets/\n\n**Please cite**:   \n\nIf you use an algorithm, dataset, or other information from StatLib, please acknowledge both StatLib and the original contributor of the material. \n\nPace and Barry (1997), \"Sparse Spatial Autoregressions\", Statistics and Probability Letters.\n\n@article{pace1997sparse,\n  title={Sparse spatial autoregressions},\n  author={Pace, R Kelley and Barry, Ronald},\n  journal={Statistics \\& Probability Letters},\n  volume={33},\n  number={3},\n  pages={291--297},\n  year={1997},\n  publisher={Elsevier}\n}\n\n**Data description**\n\nS&P Letters Data\nWe collected information on the variables using all the block groups in California from the 1990 Census. In this sample a block group on average includes 1425.5 individuals living in a geographically compact area. Naturally, the geographical area included varies inversely with the population density. We computed distances among the centroids of each block group as measured in latitude and longitude. We excluded all the block groups reporting zero entries for the independent and dependent variables. The final data contained 20,640 observations on 9 variables. The dependent variable is ln(median house value).",
+    "synthetic": false
+  },
+  "542_pollution": {
+    "tags": [],
+    "description": "**Author**:   \n**Source**: Unknown - Date unknown  \n**Please cite**:   \n\nThis is the pollution data so loved by writers of papers on ridge regression.\nSource: McDonald, G.C. and Schwing, R.C. (1973) 'Instabilities of regression\nestimates relating air pollution to mortality', Technometrics, vol.15, 463-\nVariables in order:\nPREC   Average annual precipitation in inches\nJANT   Average January temperature in degrees F\nJULT   Same for July\nOVR65  % of 1960 SMSA population aged 65 or older\nPOPN   Average household size\nEDUC   Median school years completed by those over 22\nHOUS   % of housing units which are sound & with all facilities\nDENS   Population per sq. mile in urbanized areas, 1960\nNONW   % non-white population in urbanized areas, 1960\nWWDRK  % employed in white collar occupations\nPOOR   % of families with income < $3000\nHC     Relative hydrocarbon pollution potential\nNOX    Same for nitric oxides\nSO@    Same for sulphur dioxide\nHUMID  Annual average % relative humidity at 1pm\nMORT   Total age-adjusted mortality rate per 100,000\n\n\nInformation about the dataset\nCLASSTYPE: numeric\nCLASSINDEX: none specific",
+    "synthetic": false
+  },
+  "556_analcatdata_apnea2": {
+    "tags": [],
+    "description": "**Author**:   \n**Source**: Unknown - Date unknown  \n**Please cite**:   \n\nanalcatdata    A collection of data sets used in the book \"Analyzing Categorical Data,\"\nby Jeffrey S. Simonoff, Springer-Verlag, New York, 2003. The submission\nconsists of a zip file containing two versions of each of 84 data sets,\nplus this README file. Each data set is given in comma-delimited ASCII\n(.csv) form, and Microsoft Excel (.xls) form.\n\nNOTICE: These data sets may be used freely for scientific, educational and/or\nnoncommercial purposes, provided suitable acknowledgment is given (by citing\nthe above-named reference).\n\nFurther details concerning the book, including information on statistical software\n(including sample S-PLUS/R and SAS code), are available at the web site\n\nhttp://www.stern.nyu.edu/~jsimonof/AnalCatData\n\n\nInformation about the dataset\nCLASSTYPE: numeric\nCLASSINDEX: last\n\n\nNote: Quotes, Single-Quotes and Backslashes were removed, Blanks replaced\nwith Underscores",
+    "synthetic": false
+  },
+  "557_analcatdata_apnea1": {
+    "tags": [],
+    "description": "**Author**:   \n**Source**: Unknown - Date unknown  \n**Please cite**:   \n\nanalcatdata    A collection of data sets used in the book \"Analyzing Categorical Data,\"\nby Jeffrey S. Simonoff, Springer-Verlag, New York, 2003. The submission\nconsists of a zip file containing two versions of each of 84 data sets,\nplus this README file. Each data set is given in comma-delimited ASCII\n(.csv) form, and Microsoft Excel (.xls) form.\n\nNOTICE: These data sets may be used freely for scientific, educational and/or\nnoncommercial purposes, provided suitable acknowledgment is given (by citing\nthe above-named reference).\n\nFurther details concerning the book, including information on statistical software\n(including sample S-PLUS/R and SAS code), are available at the web site\n\nhttp://www.stern.nyu.edu/~jsimonof/AnalCatData\n\n\nInformation about the dataset\nCLASSTYPE: numeric\nCLASSINDEX: last\n\n\nNote: Quotes, Single-Quotes and Backslashes were removed, Blanks replaced\nwith Underscores",
+    "synthetic": false
+  },
+  "560_bodyfat": {
+    "tags": [
+      "Biostatistics",
+      "Health",
+      "Nutrition",
+      "OpenML-Reg19",
+      "Statistics"
+    ],
+    "description": "**Author**: Roger W. Johnson  \n**Source**: [UCI (not available anymore)](https://archive.ics.uci.edu/ml/index.php), [TunedIT](http://tunedit.org/repo/UCI/numeric/bodyfat.arff)  \n**Please cite**: None. \n\nShort Summary:\nLists estimates of the percentage of body fat determined by underwater\nweighing and various body circumference measurements for 252 men.\n\nClassroom use of this data set:\nThis data set can be used to illustrate multiple regression techniques.\nAccurate measurement of body fat is inconvenient/costly and it is\ndesirable to have easy methods of estimating body fat that are not\ninconvenient/costly.\n\nMore Details:\nA variety of popular health books suggest that the readers assess their\nhealth, at least in part, by estimating their percentage of body fat. In\nBailey (1994), for instance, the reader can estimate body fat from tables\nusing their age and various skin-fold measurements obtained by using a\ncaliper. Other texts give predictive equations for body fat using body\ncircumference measurements (e.g. abdominal circumference) and/or skin-fold\nmeasurements. See, for instance, Behnke and Wilmore (1974), pp. 66-67;\nWilmore (1976), p. 247; or Katch and McArdle (1977), pp. 120-132).\n\nPercentage of body fat for an individual can be estimated once body density\nhas been determined. Folks (e.g. Siri (1956)) assume that the body consists\nof two components - lean body tissue and fat tissue. Letting\n\nD = Body Density (gm/cm^3)\nA = proportion of lean body tissue\nB = proportion of fat tissue (A+B=1)\na = density of lean body tissue (gm/cm^3)\nb = density of fat tissue (gm/cm^3)\n\nwe have\n\nD = 1/[(A/a) + (B/b)]\n\nsolving for B we find\n\nB = (1/D)*[ab/(a-b)] - [b/(a-b)].\n\nUsing the estimates a=1.10 gm/cm^3 and b=0.90 gm/cm^3 (see Katch and McArdle\n(1977), p. 111 or Wilmore (1976), p. 123) we come up with \"Siri's equation\":\n\nPercentage of Body Fat (i.e. 100*B) = 495/D - 450.\n\nVolume, and hence body density, can be accurately measured a variety of ways.\nThe technique of underwater weighing \"computes body volume as the difference\nbetween body weight measured in air and weight measured during water\nsubmersion. In other words, body volume is equal to the loss of weight in\nwater with the appropriate temperature correction for the water's density\"\n(Katch and McArdle (1977), p. 113). Using this technique,\n\nBody Density = WA/[(WA-WW)/c.f. - LV]\n\nwhere\n\nWA = Weight in air (kg)\nWW = Weight in water (kg)\nc.f. = Water correction factor (=1 at 39.2 deg F as one-gram of water\noccupies exactly one cm^3 at this temperature, =.997 at 76-78 deg F)\nLV = Residual Lung Volume (liters)\n\n(Katch and McArdle (1977), p. 115). Other methods of determining body volume\nare given in Behnke and Wilmore (1974), p. 22 ff.\n\n\nThe variables listed below, from left to right, are:\n\nDensity determined from underwater weighing\nPercent body fat from Siri's (1956) equation\nAge (years)\nWeight (lbs)\nHeight (inches)\nNeck circumference (cm)\nChest circumference (cm)\nAbdomen 2 circumference (cm)\nHip circumference (cm)\nThigh circumference (cm)\nKnee circumference (cm)\nAnkle circumference (cm)\nBiceps (extended) circumference (cm)\nForearm circumference (cm)\nWrist circumference (cm)\n\n(Measurement standards are apparently those listed in Benhke and Wilmore\n(1974), pp. 45-48 where, for instance, the abdomen 2 circumference is\nmeasured \"laterally, at the level of the iliac crests, and anteriorly, at\nthe umbilicus\".)\n\nThese data are used to produce the predictive equations for lean\nbody weight given in the abstract \"Generalized body composition prediction\nequation for men using simple measurement techniques\", K.W. Penrose, A.G.\nNelson, A.G. Fisher, FACSM, Human Performance Research Center, Brigham Young\nUniversity, Provo, Utah  84602 as listed in _Medicine and Science in Sports\nand Exercise_, vol. 17, no. 2, April 1985, p. 189. (The predictive equations\nwere obtained from the first 143 of the 252 cases that are listed below).\nThe data were generously supplied by Dr. A. Garth Fisher who gave permission to\nfreely distribute the data and use for non-commercial purposes.\n\nReferences:\n\nBailey, Covert (1994). _Smart Exercise: Burning Fat, Getting Fit_,\nHoughton-Mifflin Co., Boston, pp. 179-186.\n\nBehnke, A.R. and Wilmore, J.H. (1974). _Evaluation and Regulation of Body\nBuild and Composition_, Prentice-Hall, Englewood Cliffs, N.J.\n\nSiri, W.E. (1956), \"Gross composition of the body\", in _Advances in\nBiological and Medical Physics_, vol. IV, edited by J.H. Lawrence and C.A.\nTobias, Academic Press, Inc., New York.\n\nKatch, Frank and McArdle, William (1977). _Nutrition, Weight Control, and\nExercise_, Houghton Mifflin Co., Boston.\n\nWilmore, Jack (1976). _Athletic Training and Physical Fitness: Physiological\nPrinciples of the Conditioning Process_, Allyn and Bacon, Inc., Boston.",
+    "synthetic": false
+  },
+  "561_cpu": {
+    "tags": [
+      "Computing",
+      "Data Analysis",
+      "Performance Measurement",
+      "uci"
+    ],
+    "description": "**Author**:   \n**Source**: Unknown - Date unknown  \n**Please cite**:   \n\n!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!\n\nAttributes 2 and 8 deleted.\n\nAs used by Kilpatrick, D. & Cameron-Jones, M. (1998). Numeric prediction\nusing instance-based learning with encoding length selection. In Progress\nin Connectionist-Based Information Systems. Singapore: Springer-Verlag.\n\n!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!\n\n1. Title: Relative CPU Performance Data\n\n2. Source Information\n-- Creators: Phillip Ein-Dor and Jacob Feldmesser\n-- Ein-Dor: Faculty of Management; Tel Aviv University; Ramat-Aviv;\nTel Aviv, 69978; Israel\n-- Donor: David W. Aha (aha@ics.uci.edu) (714) 856-8779\n-- Date: October, 1987\n\n3. Past Usage:\n1. Ein-Dor and Feldmesser (CACM 4/87, pp 308-317)\n-- Results:\n-- linear regression prediction of relative cpu performance\n-- Recorded 34% average deviation from actual values\n2. Kibler,D. & Aha,D. (1988).  Instance-Based Prediction of\nReal-Valued Attributes.  In Proceedings of the CSCSI (Canadian\nAI) Conference.\n-- Results:\n-- instance-based prediction of relative cpu performance\n-- similar results; no transformations required\n- Predicted attribute: cpu relative performance (numeric)\n\n4. Relevant Information:\n-- The estimated relative performance values were estimated by the authors\nusing a linear regression method.  See their article (pp 308-313) for\nmore details on how the relative performance values were set.\n\n5. Number of Instances: 209\n\n6. Number of Attributes: 10 (6 predictive attributes, 2 non-predictive,\n1 goal field, and the linear regression's guess)\n\n7. Attribute Information:\n1. vendor name: 30\n(adviser, amdahl,apollo, basf, bti, burroughs, c.r.d, cambex, cdc, dec,\ndg, formation, four-phase, gould, honeywell, hp, ibm, ipl, magnuson,\nmicrodata, nas, ncr, nixdorf, perkin-elmer, prime, siemens, sperry,\nsratus, wang)\n2. Model Name: many unique symbols\n3. MYCT: machine cycle time in nanoseconds (integer)\n4. MMIN: minimum main memory in kilobytes (integer)\n5. MMAX: maximum main memory in kilobytes (integer)\n6. CACH: cache memory in kilobytes (integer)\n7. CHMIN: minimum channels in units (integer)\n8. CHMAX: maximum channels in units (integer)\n9. PRP: published relative performance (integer)\n10. ERP: estimated relative performance from the original article (integer)\n\n8. Missing Attribute Values: None\n\n9. Class Distribution: the class value (PRP) is continuously valued.\nPRP Value Range:   Number of Instances in Range:\n0-20               31\n21-100             121\n101-200            27\n201-300            13\n301-400            7\n401-500            4\n501-600            2\nabove 600          4\n\nSummary Statistics:\nMin  Max   Mean    SD      PRP Correlation\nMCYT:   17   1500  203.8   260.3   -0.3071\nMMIN:   64   32000 2868.0  3878.7   0.7949\nMMAX:   64   64000 11796.1 11726.6  0.8630\nCACH:   0    256   25.2    40.6     0.6626\nCHMIN:  0    52    4.7     6.8      0.6089\nCHMAX:  0    176   18.2    26.0     0.6052\nPRP:    6    1150  105.6   160.8    1.0000\nERP:   15    1238  99.3    154.8    0.9665",
+    "synthetic": false
+  },
+  "562_cpu_small": {
+    "tags": [],
+    "description": "**Author**:   \n**Source**: Unknown - Date unknown  \n**Please cite**:   \n\nThe Computer Activity databases are a collection of computer systems\nactivity measures. The data was collected from a Sun Sparcstation\n20/712 with 128 Mbytes of memory running in a multi-user university\ndepartment. Users would typically be doing a large variety of tasks\nranging from accessing the internet, editing files or running very\ncpu-bound programs.  The data was collected continuously on two\nseparate occasions. On both occassions, system activity was gathered\nevery 5 seconds. The final dataset is taken from both occasions with\nequal numbers of observations coming from each collection epoch.\n\nSystem measures used:\n1. lread - Reads (transfers per second ) between system memory and user memory.\n2. lwrite - writes (transfers per second) between system memory and user memory.\n3. scall - Number of system calls of all types per second.\n4. sread - Number of system read calls per second.\n5. swrite - Number of system write calls per second .\n6. fork - Number of system fork calls per second.\n7. exec - Number of system exec calls per second.\n8. rchar - Number of characters transferred per second by system read calls.\n9. wchar - Number of characters transfreed per second by system write calls.\n10. pgout - Number of page out requests per second.\n11. ppgout - Number of pages, paged out per second.\n12. pgfree - Number of pages per second placed on the free list.\n13. pgscan - Number of pages checked if they can be freed per second.\n14. atch - Number of page attaches (satisfying a page fault by reclaiming a page in memory) per second.\n15. pgin - Number of page-in requests per second.\n16. ppgin - Number of pages paged in per second.\n17. pflt - Number of page faults caused by protection errors (copy-on-writes).\n18. vflt - Number of page faults caused by address translation.\n19. runqsz - Process run queue size.\n20. freemem - Number of memory pages available to user processes.\n21. freeswap - Number of disk blocks available for page swapping.\n22. usr - Portion of time (%) that cpus run in user mode.\n23. sys - Portion of time (%) that cpus run in system mode.\n24. wio - Portion of time (%) that cpus are idle waiting for block IO.\n25. idle - Portion of time (%) that cpus are otherwise idle.\n\nThe two different regression tasks obtained from these databases are:\n\nCompAct\nPredict usr, the portion of time that cpus run in user mode from all attributes 1-21.\n\nCompAct(s)\nPredict usr using a restricted number (excluding the paging information (10-18)\n\nOriginal source: DELVE repository of data.\nSource: collection of regression datasets by Luis Torgo (ltorgo@ncc.up.pt) at\nhttp://www.ncc.up.pt/~ltorgo/Regression/DataSets.html\nCharacteristics: 8192 cases, 13 continuous attributes",
+    "synthetic": false
+  },
+  "573_cpu_act": {
+    "tags": [
+      "Computing",
+      "Data Analysis",
+      "DELVE",
+      "Performance Measurement"
+    ],
+    "description": "**Author**:   \n**Source**: Unknown - Date unknown  \n**Please cite**:   \n\nThe Computer Activity databases are a collection of computer systems\nactivity measures. The data was collected from a Sun Sparcstation\n20/712 with 128 Mbytes of memory running in a multi-user university\ndepartment. Users would typically be doing a large variety of tasks\nranging from accessing the internet, editing files or running very\ncpu-bound programs.  The data was collected continuously on two\nseparate occasions. On both occassions, system activity was gathered\nevery 5 seconds. The final dataset is taken from both occasions with\nequal numbers of observations coming from each collection epoch.\n\nSystem measures used:\n1. lread - Reads (transfers per second ) between system memory and user memory.\n2. lwrite - writes (transfers per second) between system memory and user memory.\n3. scall - Number of system calls of all types per second.\n4. sread - Number of system read calls per second.\n5. swrite - Number of system write calls per second .\n6. fork - Number of system fork calls per second.\n7. exec - Number of system exec calls per second.\n8. rchar - Number of characters transferred per second by system read calls.\n9. wchar - Number of characters transfreed per second by system write calls.\n10. pgout - Number of page out requests per second.\n11. ppgout - Number of pages, paged out per second.\n12. pgfree - Number of pages per second placed on the free list.\n13. pgscan - Number of pages checked if they can be freed per second.\n14. atch - Number of page attaches (satisfying a page fault by reclaiming a page in memory) per second.\n15. pgin - Number of page-in requests per second.\n16. ppgin - Number of pages paged in per second.\n17. pflt - Number of page faults caused by protection errors (copy-on-writes).\n18. vflt - Number of page faults caused by address translation.\n19. runqsz - Process run queue size.\n20. freemem - Number of memory pages available to user processes.\n21. freeswap - Number of disk blocks available for page swapping.\n22. usr - Portion of time (%) that cpus run in user mode.\n23. sys - Portion of time (%) that cpus run in system mode.\n24. wio - Portion of time (%) that cpus are idle waiting for block IO.\n25. idle - Portion of time (%) that cpus are otherwise idle.\n\nThe two different regression tasks obtained from these databases are:\n\nCompAct\nPredict usr, the portion of time that cpus run in user mode from all attributes 1-21.\n\nCompAct(s)\nPredict usr using a restricted number (excluding the paging information (10-18)\n\nSource: collection of regression datasets by Luis Torgo (ltorgo@ncc.up.pt) at\nhttp://www.ncc.up.pt/~ltorgo/Regression/DataSets.html\nOriginal source: DELVE repository of data.\nCharacteristics: 8192 cases, 22 continuous attributes",
+    "synthetic": false
+  },
+  "659_sleuth_ex1714": {
+    "tags": [
+      "Engineering",
+      "Statistics",
+      "StatLib"
+    ],
+    "description": "**Author**:   \n**Source**: Unknown - Date unknown  \n**Please cite**:   \n\nContains 110 data sets from the book 'The Statistical Sleuth'\nby Fred Ramsey and Dan Schafer; Duxbury Press, 1997.\n(schafer@stat.orst.edu) [14/Oct/97] (172k)\n\nNote: description taken from this web site:\nhttp://lib.stat.cmu.edu/datasets/\n\nFile: ../data/sleuth/ex1714.asc\n\n\nInformation about the dataset\nCLASSTYPE: numeric\nCLASSINDEX: none specific",
+    "synthetic": false
+  },
+  "663_rabe_266": {
+    "tags": [
+      "Data Science",
+      "Education",
+      "Statistics",
+      "StatLib"
+    ],
+    "description": "**Author**:   \n**Source**: Unknown - Date unknown  \n**Please cite**:   \n\nThis file contains data from Regression Analysis By Example, 2nd Edition,\nby Samprit Chatterjee and Bertram Price, John Wiley, 1991.\nData sets have names of the form 'rabe.xxx' where xxx is the page number\nin the book where the data occurs.\n\nFor additional information, Samprit Chatterjee can be reached using\n\"schatter@stern.nyu.edu\".\n\nFile: ../data/rabe/rabe.266\n\nNote: there were no information about the columns in the data set,\nhence automatically generated names\n\n\nInformation about the dataset\nCLASSTYPE: numeric\nCLASSINDEX: none specific",
+    "synthetic": false
+  },
+  "665_sleuth_case2002": {
+    "tags": [
+      "Statistics",
+      "StatLib"
+    ],
+    "description": "**Author**:   \n**Source**: Unknown - Date unknown  \n**Please cite**:   \n\nContains 110 data sets from the book 'The Statistical Sleuth'\nby Fred Ramsey and Dan Schafer; Duxbury Press, 1997.\n(schafer@stat.orst.edu) [14/Oct/97] (172k)\n\nNote: description taken from this web site:\nhttp://lib.stat.cmu.edu/datasets/\n\nFile: ../data/sleuth/case2002.asc\n\n\nInformation about the dataset\nCLASSTYPE: numeric\nCLASSINDEX: none specific",
+    "synthetic": false
+  },
+  "666_rmftsa_ladata": {
+    "tags": [
+      "Climate",
+      "Environment",
+      "Health",
+      "OpenML-Reg19",
+      "Statistics",
+      "StatLib"
+    ],
+    "description": "**Author**:   \n**Source**: Unknown - Date unknown  \n**Please cite**:   \n\nData Sets for 'Regression Models for Time Series Analysis' by\nB. Kedem and K. Fokianos, Wiley 2002. Submitted by Kostas\nFokianos (fokianos@ucy.ac.cy) [8/Nov/02] (176k)\n\nNote: - attribute names were generated manually\n- information about data taken from here:\nhttp://lib.stat.cmu.edu/datasets/\n\nFile: ../data/rmftsa/ladata\n\nLA Pollution-Mortality Study:\n1970-1979, 508 observations,  6-day spacing. Weekly FILTERED data.\nThe data were lowpass filtered, filtering out frequencies above 0.1\ncycles per day.\nMortality:          (1) Mrt: Total Mortality\n(2) Rsp: Respiratory Mortality\n(3) Crd: Cardiovascular Mortality\nWeather:            (4) Tmp: Temperature\n(5) Hum: Relative Humidity\nPollution:          (6) Crb: Carbon Monoxide\n(7) Slf: Sulfur Dioxideglm.LAshumway\n(8) Nit: Nitrogen Dioxide\n(9) Hdr: Hydrocarbons\n(10) Ozn: Ozone\n(11) Par: Particulates\n\n\nInformation about the dataset\nCLASSTYPE: numeric\nCLASSINDEX: none specific",
+    "synthetic": false
+  },
+  "678_visualizing_environmental": {
+    "tags": [
+      "Agriculture",
+      "Data",
+      "Environment",
+      "Science",
+      "StatLib"
+    ],
+    "description": "**Author**:   \n**Source**: Unknown - Date unknown  \n**Please cite**:   \n\nThis S dump contains 22 data sets from the\nbook Visualizing Data published by\nHobart Press (books@hobart.com).\nThe dump was created by data.dump()\nand can be read back into S by data.restore().\nThe name of each S data set is the name of\nthe data set used in the book. To find the\ndescription of the data set in the book look\nunder the entry - data, name - in the index.\nFor example, one data set is barley.\nTo find the description of barley, look\nin the index under the entry - data, barley.\n\nFile: ../data/visualizing/environmental.csv\n\n\nInformation about the dataset\nCLASSTYPE: numeric\nCLASSINDEX: none specific",
+    "synthetic": false
+  },
+  "687_sleuth_ex1605": {
+    "tags": [
+      "Statistics",
+      "StatLib"
+    ],
+    "description": "**Author**:   \n**Source**: Unknown - Date unknown  \n**Please cite**:   \n\nContains 110 data sets from the book 'The Statistical Sleuth'\nby Fred Ramsey and Dan Schafer; Duxbury Press, 1997.\n(schafer@stat.orst.edu) [14/Oct/97] (172k)\n\nNote: description taken from this web site:\nhttp://lib.stat.cmu.edu/datasets/\n\nFile: ../data/sleuth/ex1605.asc\n\n\nInformation about the dataset\nCLASSTYPE: numeric\nCLASSINDEX: none specific",
+    "synthetic": false
+  },
+  "690_visualizing_galaxy": {
+    "tags": [
+      "Geography",
+      "Statistics",
+      "StatLib",
+      "Visualization"
+    ],
+    "description": "**Author**:   \n**Source**: Unknown - Date unknown  \n**Please cite**:   \n\nThis S dump contains 22 data sets from the\nbook Visualizing Data published by\nHobart Press (books@hobart.com).\nThe dump was created by data.dump()\nand can be read back into S by data.restore().\nThe name of each S data set is the name of\nthe data set used in the book. To find the\ndescription of the data set in the book look\nunder the entry - data, name - in the index.\nFor example, one data set is barley.\nTo find the description of barley, look\nin the index under the entry - data, barley.\n\nFile: ../data/visualizing/galaxy.csv\n\n\nInformation about the dataset\nCLASSTYPE: numeric\nCLASSINDEX: none specific",
+    "synthetic": false
+  },
+  "695_chatfield_4": {
+    "tags": [
+      "Climate Science",
+      "Environmental Science",
+      "Meteorology",
+      "Oceanography",
+      "OpenML-Reg19",
+      "Statistics"
+    ],
+    "description": "**Author**:   \n**Source**: Unknown - Date unknown  \n**Please cite**:   \n\nThis file is a text file giving details about the time series analysed\nin 'The Analysis of Time Series' by Chris Chatfield.\nThe 5th edn was published in 1996 and the 6th edn in 2003.\nThe series are listed separately at the author's home web site at\nwww.bath.ac.uk/~mascc/  and via the CRC Press web site at\nwww.crcpress.com\nAn individual series can readily be abstracted from this file.\n\n\nFigure 11.1 - the sunspots data is available in many places but is\nrepeated here for convenience.\nMonthly sunspots numbers from 1749 to 1983.\n\n\nNote: attribute names were generated automatically since there was no\ninformation in the data itself.\n\n\nInformation about the dataset\nCLASSTYPE: numeric\nCLASSINDEX: none specific",
+    "synthetic": false
+  },
+  "706_sleuth_case1202": {
+    "tags": [
+      "Statistics",
+      "StatLib"
+    ],
+    "description": "**Author**:   \n**Source**: Unknown - Date unknown  \n**Please cite**:   \n\nContains 110 data sets from the book 'The Statistical Sleuth'\nby Fred Ramsey and Dan Schafer; Duxbury Press, 1997.\n(schafer@stat.orst.edu) [14/Oct/97] (172k)\n\nNote: description taken from this web site:\nhttp://lib.stat.cmu.edu/datasets/\n\nFile: ../data/sleuth/case1202.asc\n\n\nInformation about the dataset\nCLASSTYPE: numeric\nCLASSINDEX: none specific",
+    "synthetic": false
+  },
+  "712_chscase_geyser1": {
+    "tags": [
+      "Education",
+      "Sociology",
+      "Statistics",
+      "StatLib"
+    ],
+    "description": "**Author**:   \n**Source**: Unknown - Date unknown  \n**Please cite**:   \n\nFile README\n-----------\n\nchscase  A collection of the data sets used in the book\n\"A Casebook for a First Course in Statistics and Data Analysis,\"\nby Samprit Chatterjee, Mark S. Handcock and Jeffrey S. Simonoff,\nJohn Wiley and Sons, New York, 1995. Submitted by\nSamprit Chatterjee (schatterjee@stern.nyu.edu),\nMark Handcock (mhandcock@stern.nyu.edu) and\nJeff Simonoff (jsimonoff@stern.nyu.edu)\n\nThis submission consists of 38 files, plus this README file.\nEach file represents a data set analyzed in the book. The names\nof the files correspond to the names used in the book. The data\nfiles are written in plain ASCII (character) text. Missing\nvalues are represented by \"M\" in all data files.\n\nMore information about the data sets and the book can be\nobtained via gopher at the address\nswis.stern.nyu.edu\n\nThe information is filed under\n---> Academic Departments & Research Centers\n---> Statistics and Operations Research\n---> Publications\n---> A Casebook for a First Course in Statistics and Data Analysis\n---> Welcome!\n\nIt can also be accessed from the World Wide Web (WWW) using a\nWWW browser (e.g., netscape) starting from the URL address\nhttp://www.stern.nyu.edu/SOR/Casebook\n\n\n\nNOTICE: These datasets may be used freely for scientific,\neducational and/or non-commercial purposes, provided suitable\nacknowledgment is given (by citing the Chatterjee, Handcock and\nSimonoff reference above).\n\nFile: geyser1.dat\n\nNote: attribute names were generated automatically since there was no\ninformation in the data itself.\n\n\nInformation about the dataset\nCLASSTYPE: numeric\nCLASSINDEX: none specific",
+    "synthetic": false
+  }
+}
